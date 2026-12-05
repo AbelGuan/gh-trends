@@ -1,0 +1,390 @@
+{
+ "date": "2026-12-05",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-05 16:56:27",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2026-12-04",
+ "dropped": [
+  {
+   "repo": "backnotprop/plannotator",
+   "url": "https://github.com/backnotprop/plannotator",
+   "rank": 1,
+   "stars": 16364,
+   "today": 1153
+  },
+  {
+   "repo": "GoogleChrome/modern-web-guidance-src",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+   "rank": 3,
+   "stars": 12519,
+   "today": 1319
+  },
+  {
+   "repo": "n8n-io/nod",
+   "url": "https://github.com/n8n-io/nod",
+   "rank": 4,
+   "stars": 6575,
+   "today": 2652
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "rank": 5,
+   "stars": 58065,
+   "today": 1511
+  },
+  {
+   "repo": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "rank": 7,
+   "stars": 60378,
+   "today": 933
+  },
+  {
+   "repo": "tradermonty/claude-trading-skills",
+   "url": "https://github.com/tradermonty/claude-trading-skills",
+   "rank": 8,
+   "stars": 9658,
+   "today": 1089
+  },
+  {
+   "repo": "ag-ui-protocol/ag-ui",
+   "url": "https://github.com/ag-ui-protocol/ag-ui",
+   "rank": 9,
+   "stars": 22578,
+   "today": 753
+  },
+  {
+   "repo": "meta/astryx",
+   "url": "https://github.com/meta/astryx",
+   "rank": 10,
+   "stars": 34751,
+   "today": 1409
+  },
+  {
+   "repo": "pookjw/HermesEnabler",
+   "url": "https://github.com/pookjw/HermesEnabler",
+   "rank": 11,
+   "stars": 2783,
+   "today": 248
+  },
+  {
+   "repo": "we-promise/sure",
+   "url": "https://github.com/we-promise/sure",
+   "rank": 12,
+   "stars": 19022,
+   "today": 929
+  },
+  {
+   "repo": "obsidianmd/obsidian-skills",
+   "url": "https://github.com/obsidianmd/obsidian-skills",
+   "rank": 13,
+   "stars": 56104,
+   "today": 2175
+  },
+  {
+   "repo": "dream-num/univer",
+   "url": "https://github.com/dream-num/univer",
+   "rank": 14,
+   "stars": 32504,
+   "today": 675
+  },
+  {
+   "repo": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "rank": 15,
+   "stars": 14032,
+   "today": 2577
+  }
+ ],
+ "items": [
+  {
+   "repo": "anthropics/formal-math",
+   "url": "https://github.com/anthropics/formal-math",
+   "desc": "",
+   "lang": "Lean",
+   "stars": 1966,
+   "forks": 254,
+   "today": 761,
+   "period": "this week",
+   "contributors": [
+    "eeeasley",
+    "claude",
+    "jleder3",
+    "steinke-ant",
+    "rfurman"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "p-e-w/heretic",
+   "url": "https://github.com/p-e-w/heretic",
+   "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "lang": "Python",
+   "stars": 45577,
+   "forks": 8649,
+   "today": 2050,
+   "period": "this week",
+   "contributors": [
+    "p-e-w",
+    "dependabot",
+    "Vinay-Umrethe",
+    "anrp",
+    "spikymoth"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "lang": "Python",
+   "stars": 22198,
+   "forks": 3086,
+   "today": 4676,
+   "period": "this week",
+   "contributors": [
+    "zhouxiaoka",
+    "cursoragent",
+    "claude",
+    "codex",
+    "HEOJUNFO"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "lang": "Python",
+   "stars": 80820,
+   "forks": 7507,
+   "today": 4550,
+   "period": "this week",
+   "contributors": [
+    "mvanhorn",
+    "claude",
+    "tmchow",
+    "iliaal",
+    "dependabot"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-04",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 6
+  },
+  {
+   "repo": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "lang": "",
+   "stars": 133846,
+   "forks": 14671,
+   "today": 3289,
+   "period": "this week",
+   "contributors": [
+    "necatiozmen",
+    "claude",
+    "omeraplak",
+    "doanbactam",
+    "LeeDoYup"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "cathrynlavery/diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "lang": "HTML",
+   "stars": 79325,
+   "forks": 5555,
+   "today": 4880,
+   "period": "this week",
+   "contributors": [
+    "cathrynlavery",
+    "github-actions",
+    "rudycelekli",
+    "mvanhorn",
+    "claude"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "HKUDS/CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "lang": "Python",
+   "stars": 71109,
+   "forks": 6699,
+   "today": 4236,
+   "period": "this week",
+   "contributors": [
+    "yuh-yang",
+    "claude",
+    "AiMiDi",
+    "omerarslan0",
+    "hito0512"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "lang": "Shell",
+   "stars": 333008,
+   "forks": 29844,
+   "today": 6175,
+   "period": "this week",
+   "contributors": [
+    "obra",
+    "arittr",
+    "claude",
+    "clkao",
+    "arimu1"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "lang": "TypeScript",
+   "stars": 16576,
+   "forks": 1909,
+   "today": 2963,
+   "period": "this week",
+   "contributors": [
+    "JLXIA",
+    "davideast",
+    "rudycelekli",
+    "Emp1500",
+    "dalmaer"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-04",
+   "change": "down",
+   "delta": 7,
+   "prev_rank": 2
+  },
+  {
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": 157131,
+   "forks": 10106,
+   "today": 14211,
+   "period": "this week",
+   "contributors": [
+    "nwparker",
+    "brennanb2025",
+    "OrcaWin",
+    "AmethystLiang",
+    "Jinwoo-H"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "toeverything/AFFiNE",
+   "url": "https://github.com/toeverything/AFFiNE",
+   "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+   "lang": "TypeScript",
+   "stars": 82443,
+   "forks": 6229,
+   "today": 3257,
+   "period": "this week",
+   "contributors": [
+    "darkskygit",
+    "pengx17",
+    "JimmFly",
+    "renovate",
+    "EYHN"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "yc-software/qm",
+   "url": "https://github.com/yc-software/qm",
+   "desc": "Multiplayer agent harness for teams",
+   "lang": "TypeScript",
+   "stars": 16306,
+   "forks": 2022,
+   "today": 440,
+   "period": "this week",
+   "contributors": [
+    "ReganBell",
+    "16francej",
+    "garrytan",
+    "evebouf",
+    "claude"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "lang": "TypeScript",
+   "stars": 21747,
+   "forks": 2674,
+   "today": 1667,
+   "period": "this week",
+   "contributors": [
+    "cursoragent",
+    "poteto",
+    "djiang-jq",
+    "minupalaniappan",
+    "ericzakariasson"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}

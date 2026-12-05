@@ -1,0 +1,359 @@
+{
+ "date": "2026-12-05",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-05 16:56:27",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-04",
+ "dropped": [
+  {
+   "repo": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "rank": 1,
+   "stars": 34510,
+   "today": 1422
+  },
+  {
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "rank": 2,
+   "stars": 332285,
+   "today": 904
+  },
+  {
+   "repo": "HKUDS/CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "rank": 3,
+   "stars": 70574,
+   "today": 585
+  },
+  {
+   "repo": "jingyaogong/minimind",
+   "url": "https://github.com/jingyaogong/minimind",
+   "rank": 4,
+   "stars": 75309,
+   "today": 513
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "rank": 6,
+   "stars": 216287,
+   "today": 966
+  },
+  {
+   "repo": "nginx/nginx",
+   "url": "https://github.com/nginx/nginx",
+   "rank": 7,
+   "stars": 34362,
+   "today": 119
+  },
+  {
+   "repo": "openvinotoolkit/openvino",
+   "url": "https://github.com/openvinotoolkit/openvino",
+   "rank": 8,
+   "stars": 13751,
+   "today": 126
+  },
+  {
+   "repo": "cathrynlavery/diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "rank": 9,
+   "stars": 78611,
+   "today": 759
+  },
+  {
+   "repo": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "rank": 10,
+   "stars": 80263,
+   "today": 689
+  },
+  {
+   "repo": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "rank": 11,
+   "stars": 16150,
+   "today": 490
+  },
+  {
+   "repo": "mjmirza/app-store-compliance",
+   "url": "https://github.com/mjmirza/app-store-compliance",
+   "rank": 12,
+   "stars": 10979,
+   "today": 402
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "url": "https://github.com/Tracer-Cloud/opensre",
+   "rank": 13,
+   "stars": 18039,
+   "today": 365
+  },
+  {
+   "repo": "toeverything/AFFiNE",
+   "url": "https://github.com/toeverything/AFFiNE",
+   "rank": 14,
+   "stars": 82170,
+   "today": 446
+  },
+  {
+   "repo": "XiaoYouChR/Ghost-Downloader-3",
+   "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+   "rank": 15,
+   "stars": 24302,
+   "today": 833
+  },
+  {
+   "repo": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "rank": 16,
+   "stars": 21600,
+   "today": 694
+  }
+ ],
+ "items": [
+  {
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": 339877,
+   "forks": 28774,
+   "today": 694,
+   "period": "today",
+   "contributors": [
+    "mattpocock",
+    "claude",
+    "github-actions",
+    "gabimoncha"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "desc": "Bitcoin Core integration/staging tree",
+   "lang": "C++",
+   "stars": 91136,
+   "forks": 39573,
+   "today": 49,
+   "period": "today",
+   "contributors": [
+    "laanwj",
+    "fanquake",
+    "achow101",
+    "sipa",
+    "hebasto"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "lang": "TypeScript",
+   "stars": 17528,
+   "forks": 1238,
+   "today": 231,
+   "period": "today",
+   "contributors": [
+    "i-subham23",
+    "AbhinRustagi",
+    "claude",
+    "ankit-thesys",
+    "zahlekhan"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "desc": "",
+   "lang": "Python",
+   "stars": 20571,
+   "forks": 2996,
+   "today": 297,
+   "period": "today",
+   "contributors": [
+    "rohitprasad15",
+    "devikaverma",
+    "claude",
+    "rkfshakti",
+    "Ayushdevo"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "Universidade-Livre/ciencia-da-computacao",
+   "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+   "desc": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+   "lang": "",
+   "stars": 21369,
+   "forks": 1770,
+   "today": 59,
+   "period": "today",
+   "contributors": [
+    "Camilotk",
+    "mateusrovedaa",
+    "matheusfelipeog",
+    "jeffque",
+    "alissongdev"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "ravindu644/Droidspaces-OSS",
+   "url": "https://github.com/ravindu644/Droidspaces-OSS",
+   "desc": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+   "lang": "Kotlin",
+   "stars": 3220,
+   "forks": 402,
+   "today": 135,
+   "period": "today",
+   "contributors": [
+    "ravindu644",
+    "weblate",
+    "yoshi3jp",
+    "snowwolf725",
+    "seriaTvT"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 7356,
+   "forks": 1487,
+   "today": 28,
+   "period": "today",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "claude",
+    "ChazyTheBest",
+    "dependabot"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "lang": "TypeScript",
+   "stars": 31531,
+   "forks": 2618,
+   "today": 66,
+   "period": "today",
+   "contributors": [
+    "varonix0",
+    "maidul98",
+    "akhilmhdh",
+    "scott-ray-wilson",
+    "sheensantoscapadngan"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "lang": "TypeScript",
+   "stars": 21747,
+   "forks": 2674,
+   "today": 279,
+   "period": "today",
+   "contributors": [
+    "cursoragent",
+    "poteto",
+    "djiang-jq",
+    "minupalaniappan",
+    "ericzakariasson"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-04",
+   "change": "down",
+   "delta": 4,
+   "prev_rank": 5
+  },
+  {
+   "repo": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "desc": "Chrome DevTools for coding agents",
+   "lang": "TypeScript",
+   "stars": 60730,
+   "forks": 4948,
+   "today": 158,
+   "period": "today",
+   "contributors": [
+    "OrKoN",
+    "dependabot",
+    "Lightning00Blade",
+    "yulunz",
+    "browser-automation-bot"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "TauricResearch/TradingAgents",
+   "url": "https://github.com/TauricResearch/TradingAgents",
+   "desc": "TradingAgents: Towards Agentic Finance Research",
+   "lang": "TypeScript",
+   "stars": 125353,
+   "forks": 23973,
+   "today": 215,
+   "period": "today",
+   "contributors": [
+    "Yijia-Xiao",
+    "EdwardoSunny",
+    "CadeYu",
+    "luohy15",
+    "claude"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-04",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
