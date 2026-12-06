@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-06",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-06 16:43:49",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2026-12-05",
+ "dropped": [
+  {
+   "repo": "HKUDS/CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "rank": 7,
+   "stars": 71109,
+   "today": 4236
+  },
+  {
+   "repo": "toeverything/AFFiNE",
+   "url": "https://github.com/toeverything/AFFiNE",
+   "rank": 11,
+   "stars": 82443,
+   "today": 3257
+  }
+ ],
+ "items": [
+  {
+   "repo": "anthropics/formal-math",
+   "url": "https://github.com/anthropics/formal-math",
+   "desc": "",
+   "lang": "Lean",
+   "stars": 2064,
+   "forks": 265,
+   "today": 864,
+   "period": "this week",
+   "contributors": [
+    "eeeasley",
+    "claude",
+    "jleder3",
+    "steinke-ant",
+    "rfurman"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-05",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 1
+  },
+  {
+   "repo": "p-e-w/heretic",
+   "url": "https://github.com/p-e-w/heretic",
+   "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "lang": "Python",
+   "stars": 45778,
+   "forks": 8797,
+   "today": 2158,
+   "period": "this week",
+   "contributors": [
+    "p-e-w",
+    "dependabot",
+    "Vinay-Umrethe",
+    "anrp",
+    "spikymoth"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-05",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 2
+  },
+  {
+   "repo": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "lang": "",
+   "stars": 135220,
+   "forks": 14856,
+   "today": 4625,
+   "period": "this week",
+   "contributors": [
+    "necatiozmen",
+    "claude",
+    "omeraplak",
+    "doanbactam",
+    "LeeDoYup"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-05",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 5
+  },
+  {
+   "repo": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "lang": "Python",
+   "stars": 81183,
+   "forks": 7542,
+   "today": 4425,
+   "period": "this week",
+   "contributors": [
+    "mvanhorn",
+    "claude",
+    "tmchow",
+    "iliaal",
+    "dependabot"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-05",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 4
+  },
+  {
+   "repo": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "lang": "Python",
+   "stars": 35633,
+   "forks": 3528,
+   "today": 8163,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "elementalsouls",
+    "injectifytest",
+    "github-actions",
+    "rudycelekli"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-05",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "lang": "Python",
+   "stars": 22438,
+   "forks": 3113,
+   "today": 4478,
+   "period": "this week",
+   "contributors": [
+    "zhouxiaoka",
+    "cursoragent",
+    "claude",
+    "codex",
+    "HEOJUNFO"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-05",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 3
+  },
+  {
+   "repo": "cathrynlavery/diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "lang": "HTML",
+   "stars": 79684,
+   "forks": 5595,
+   "today": 4816,
+   "period": "this week",
+   "contributors": [
+    "cathrynlavery",
+    "github-actions",
+    "rudycelekli",
+    "mvanhorn",
+    "claude"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-05",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 6
+  },
+  {
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": 158941,
+   "forks": 10257,
+   "today": 14537,
+   "period": "this week",
+   "contributors": [
+    "nwparker",
+    "brennanb2025",
+    "AmethystLiang",
+    "OrcaWin",
+    "Jinwoo-H"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-05",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 10
+  },
+  {
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "lang": "Shell",
+   "stars": 333477,
+   "forks": 29905,
+   "today": 5922,
+   "period": "this week",
+   "contributors": [
+    "obra",
+    "arittr",
+    "claude",
+    "clkao",
+    "arimu1"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-05",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 8
+  },
+  {
+   "repo": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "lang": "TypeScript",
+   "stars": 16826,
+   "forks": 1931,
+   "today": 2930,
+   "period": "this week",
+   "contributors": [
+    "JLXIA",
+    "davideast",
+    "rudycelekli",
+    "Emp1500",
+    "dalmaer"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-05",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 9
+  },
+  {
+   "repo": "yc-software/qm",
+   "url": "https://github.com/yc-software/qm",
+   "desc": "Multiplayer agent harness for teams",
+   "lang": "TypeScript",
+   "stars": 16381,
+   "forks": 2029,
+   "today": 530,
+   "period": "this week",
+   "contributors": [
+    "ReganBell",
+    "16francej",
+    "garrytan",
+    "evebouf",
+    "claude"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-05",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 12
+  },
+  {
+   "repo": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "lang": "TypeScript",
+   "stars": 21989,
+   "forks": 2768,
+   "today": 1728,
+   "period": "this week",
+   "contributors": [
+    "cursoragent",
+    "poteto",
+    "djiang-jq",
+    "minupalaniappan",
+    "ericzakariasson"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-05",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 13
+  },
+  {
+   "repo": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "lang": "TypeScript",
+   "stars": 18560,
+   "forks": 1353,
+   "today": 2111,
+   "period": "this week",
+   "contributors": [
+    "i-subham23",
+    "AbhinRustagi",
+    "claude",
+    "ankit-thesys",
+    "zahlekhan"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-05",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "mjmirza/app-store-compliance",
+   "url": "https://github.com/mjmirza/app-store-compliance",
+   "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+   "lang": "Shell",
+   "stars": 11294,
+   "forks": 957,
+   "today": 3008,
+   "period": "this week",
+   "contributors": [
+    "mjmirza",
+    "rudycelekli",
+    "satanyakiv",
+    "google-labs-jules",
+    "harpreetkbadhan"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-05",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
