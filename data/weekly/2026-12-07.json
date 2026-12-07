@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-07",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-07 17:42:33",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2026-12-06",
+ "dropped": [
+  {
+   "repo": "mjmirza/app-store-compliance",
+   "url": "https://github.com/mjmirza/app-store-compliance",
+   "rank": 14,
+   "stars": 11294,
+   "today": 3008
+  }
+ ],
+ "items": [
+  {
+   "repo": "anthropics/formal-math",
+   "url": "https://github.com/anthropics/formal-math",
+   "desc": "",
+   "lang": "Lean",
+   "stars": 2175,
+   "forks": 279,
+   "today": 949,
+   "period": "this week",
+   "contributors": [
+    "eeeasley",
+    "claude",
+    "jleder3",
+    "steinke-ant",
+    "rfurman"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-06",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 1
+  },
+  {
+   "repo": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "lang": "",
+   "stars": 136277,
+   "forks": 14944,
+   "today": 5939,
+   "period": "this week",
+   "contributors": [
+    "necatiozmen",
+    "claude",
+    "omeraplak",
+    "doanbactam",
+    "LeeDoYup"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-06",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 3
+  },
+  {
+   "repo": "p-e-w/heretic",
+   "url": "https://github.com/p-e-w/heretic",
+   "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "lang": "Python",
+   "stars": 46163,
+   "forks": 9038,
+   "today": 2057,
+   "period": "this week",
+   "contributors": [
+    "p-e-w",
+    "dependabot",
+    "Vinay-Umrethe",
+    "anrp",
+    "spikymoth"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-06",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 2
+  },
+  {
+   "repo": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "lang": "Python",
+   "stars": 81646,
+   "forks": 7570,
+   "today": 4233,
+   "period": "this week",
+   "contributors": [
+    "mvanhorn",
+    "claude",
+    "tmchow",
+    "iliaal",
+    "dependabot"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-06",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 4
+  },
+  {
+   "repo": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "lang": "Python",
+   "stars": 22847,
+   "forks": 3103,
+   "today": 4162,
+   "period": "this week",
+   "contributors": [
+    "zhouxiaoka",
+    "cursoragent",
+    "claude",
+    "codex",
+    "HEOJUNFO"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-06",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 6
+  },
+  {
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": 161780,
+   "forks": 10399,
+   "today": 15240,
+   "period": "this week",
+   "contributors": [
+    "nwparker",
+    "brennanb2025",
+    "AmethystLiang",
+    "OrcaWin",
+    "Jinwoo-H"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-06",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 8
+  },
+  {
+   "repo": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "lang": "TypeScript",
+   "stars": 19880,
+   "forks": 1510,
+   "today": 3232,
+   "period": "this week",
+   "contributors": [
+    "i-subham23",
+    "AbhinRustagi",
+    "claude",
+    "ankit-thesys",
+    "zahlekhan"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-06",
+   "change": "up",
+   "delta": -6,
+   "prev_rank": 13
+  },
+  {
+   "repo": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "lang": "Python",
+   "stars": 36086,
+   "forks": 3542,
+   "today": 7983,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "elementalsouls",
+    "injectifytest",
+    "github-actions",
+    "rudycelekli"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-06",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 5
+  },
+  {
+   "repo": "kunkundi/crossdesk",
+   "url": "https://github.com/kunkundi/crossdesk",
+   "desc": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+   "lang": "C++",
+   "stars": 12236,
+   "forks": 1354,
+   "today": 2822,
+   "period": "this week",
+   "contributors": [
+    "kunkundi",
+    "pzcn",
+    "kaipol",
+    "Altairpaca",
+    "jihtsan"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-06",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "cathrynlavery/diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "lang": "HTML",
+   "stars": 80104,
+   "forks": 5594,
+   "today": 4658,
+   "period": "this week",
+   "contributors": [
+    "cathrynlavery",
+    "github-actions",
+    "rudycelekli",
+    "mvanhorn",
+    "claude"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-06",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 7
+  },
+  {
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "lang": "Shell",
+   "stars": 334143,
+   "forks": 29943,
+   "today": 5642,
+   "period": "this week",
+   "contributors": [
+    "obra",
+    "arittr",
+    "claude",
+    "clkao",
+    "arimu1"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-06",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 9
+  },
+  {
+   "repo": "yc-software/qm",
+   "url": "https://github.com/yc-software/qm",
+   "desc": "Multiplayer agent harness for teams",
+   "lang": "TypeScript",
+   "stars": 16463,
+   "forks": 2036,
+   "today": 405,
+   "period": "this week",
+   "contributors": [
+    "ReganBell",
+    "16francej",
+    "garrytan",
+    "evebouf",
+    "claude"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-06",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 11
+  },
+  {
+   "repo": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "lang": "TypeScript",
+   "stars": 22199,
+   "forks": 2767,
+   "today": 1798,
+   "period": "this week",
+   "contributors": [
+    "cursoragent",
+    "poteto",
+    "djiang-jq",
+    "minupalaniappan",
+    "ericzakariasson"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-06",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 12
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "desc": "Bitcoin Core integration/staging tree",
+   "lang": "C++",
+   "stars": 91927,
+   "forks": 39787,
+   "today": 724,
+   "period": "this week",
+   "contributors": [
+    "laanwj",
+    "fanquake",
+    "achow101",
+    "sipa",
+    "hebasto"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-06",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "lang": "TypeScript",
+   "stars": 17073,
+   "forks": 1924,
+   "today": 2853,
+   "period": "this week",
+   "contributors": [
+    "JLXIA",
+    "davideast",
+    "rudycelekli",
+    "Emp1500",
+    "dalmaer"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-06",
+   "change": "down",
+   "delta": 5,
+   "prev_rank": 10
+  }
+ ]
+}
