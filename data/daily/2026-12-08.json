@@ -1,0 +1,507 @@
+{
+ "date": "2026-12-08",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-08 19:47:42",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-07",
+ "dropped": [
+  {
+   "repo": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "rank": 1,
+   "stars": 55172,
+   "today": 1170
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "rank": 2,
+   "stars": 91927,
+   "today": 276
+  },
+  {
+   "repo": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "rank": 4,
+   "stars": 24874,
+   "today": 306
+  },
+  {
+   "repo": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "rank": 6,
+   "stars": 32792,
+   "today": 702
+  },
+  {
+   "repo": "ArnasDon/wacrm",
+   "url": "https://github.com/ArnasDon/wacrm",
+   "rank": 11,
+   "stars": 3749,
+   "today": 357
+  }
+ ],
+ "items": [
+  {
+   "repo": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "desc": "Chrome DevTools for coding agents",
+   "lang": "TypeScript",
+   "stars": 61982,
+   "forks": 5243,
+   "today": 400,
+   "period": "today",
+   "contributors": [
+    "OrKoN",
+    "dependabot",
+    "Lightning00Blade",
+    "yulunz",
+    "browser-automation-bot"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-07",
+   "change": "up",
+   "delta": -6,
+   "prev_rank": 7
+  },
+  {
+   "repo": "helm/helm",
+   "url": "https://github.com/helm/helm",
+   "desc": "The Kubernetes Package Manager",
+   "lang": "Go",
+   "stars": 30647,
+   "forks": 7970,
+   "today": 17,
+   "period": "today",
+   "contributors": [
+    "technosophos",
+    "adamreese",
+    "mattfarina",
+    "dependabot",
+    "gjenkins8"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-07",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "lang": "Python",
+   "stars": 9563,
+   "forks": 908,
+   "today": 1704,
+   "period": "today",
+   "contributors": [
+    "RinDig",
+    "claude",
+    "cursoragent"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-07",
+   "change": "up",
+   "delta": -5,
+   "prev_rank": 8
+  },
+  {
+   "repo": "ruvnet/ruflo",
+   "url": "https://github.com/ruvnet/ruflo",
+   "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+   "lang": "TypeScript",
+   "stars": 83178,
+   "forks": 9823,
+   "today": 135,
+   "period": "today",
+   "contributors": [
+    "ruvnet",
+    "claude",
+    "rudycelekli",
+    "proffesor-for-testing"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-07",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "prettier/prettier",
+   "url": "https://github.com/prettier/prettier",
+   "desc": "Prettier is an opinionated code formatter.",
+   "lang": "JavaScript",
+   "stars": 52533,
+   "forks": 5081,
+   "today": 17,
+   "period": "today",
+   "contributors": [
+    "fisker",
+    "renovate",
+    "dependabot",
+    "vjeux",
+    "sosukesuzuki"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-07",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "fluxcd/flux2",
+   "url": "https://github.com/fluxcd/flux2",
+   "desc": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+   "lang": "Go",
+   "stars": 8600,
+   "forks": 843,
+   "today": 5,
+   "period": "today",
+   "contributors": [
+    "stefanprodan",
+    "hiddeco",
+    "matheuscscp",
+    "fluxcdbot",
+    "dependabot"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-07",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "rohitg00/ai-engineering-from-scratch",
+   "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+   "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+   "lang": "Python",
+   "stars": 82133,
+   "forks": 14836,
+   "today": 219,
+   "period": "today",
+   "contributors": [
+    "rohitg00",
+    "github-actions",
+    "claude",
+    "abhinav-m22",
+    "jkhandebharad"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-07",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "lang": "TypeScript",
+   "stars": 21159,
+   "forks": 1670,
+   "today": 1182,
+   "period": "today",
+   "contributors": [
+    "i-subham23",
+    "AbhinRustagi",
+    "claude",
+    "ankit-thesys",
+    "zahlekhan"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-07",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 10
+  },
+  {
+   "repo": "elastic/elasticsearch",
+   "url": "https://github.com/elastic/elasticsearch",
+   "desc": "Free and Open Source, Distributed, RESTful Search Engine",
+   "lang": "Java",
+   "stars": 79003,
+   "forks": 26143,
+   "today": 40,
+   "period": "today",
+   "contributors": [
+    "elasticsearchmachine",
+    "kimchy",
+    "martijnvg",
+    "nik9000",
+    "s1monw"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-07",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "nodejs/node",
+   "url": "https://github.com/nodejs/node",
+   "desc": "Node.js JavaScript runtime ✨🐢🚀✨",
+   "lang": "JavaScript",
+   "stars": 123674,
+   "forks": 37969,
+   "today": 79,
+   "period": "today",
+   "contributors": [
+    "Trott",
+    "ry",
+    "bnoordhuis",
+    "addaleax",
+    "isaacs"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-07",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "lang": "Rust",
+   "stars": 12383,
+   "forks": 1035,
+   "today": 1416,
+   "period": "today",
+   "contributors": [
+    "anerli",
+    "thrgreenwald",
+    "github-actions",
+    "claude",
+    "ambikeesshh"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-07",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 8896,
+   "forks": 1789,
+   "today": 713,
+   "period": "today",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "claude",
+    "ChazyTheBest",
+    "dependabot"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-07",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 12
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "lang": "Python",
+   "stars": 82349,
+   "forks": 7921,
+   "today": 464,
+   "period": "today",
+   "contributors": [
+    "danielhanchen",
+    "pre-commit-ci",
+    "shimmyshimmer",
+    "NilayYadav",
+    "rolandtannous"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-07",
+   "change": "down",
+   "delta": 4,
+   "prev_rank": 9
+  },
+  {
+   "repo": "rancher/rancher",
+   "url": "https://github.com/rancher/rancher",
+   "desc": "Complete container management platform",
+   "lang": "Go",
+   "stars": 26136,
+   "forks": 3255,
+   "today": 2,
+   "period": "today",
+   "contributors": [
+    "ibuildthecloud",
+    "kinarashah",
+    "dramich",
+    "jakefhyde",
+    "jiaqiluo"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-07",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "goharbor/harbor",
+   "url": "https://github.com/goharbor/harbor",
+   "desc": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+   "lang": "Go",
+   "stars": 29891,
+   "forks": 5469,
+   "today": 22,
+   "period": "today",
+   "contributors": [
+    "ywk253100",
+    "reasonerjt",
+    "wy65701436",
+    "steven-zou",
+    "wknet123"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-07",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "zeux/meshoptimizer",
+   "url": "https://github.com/zeux/meshoptimizer",
+   "desc": "Mesh optimization library that makes meshes smaller and faster to render",
+   "lang": "C++",
+   "stars": 9225,
+   "forks": 800,
+   "today": 60,
+   "period": "today",
+   "contributors": [
+    "zeux",
+    "mosra",
+    "corporateshark",
+    "dtrebilco",
+    "l0calh05t"
+   ],
+   "rank": 16,
+   "prev_day": "2026-12-07",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "desc": "Local inference engine optimized for NVIDIA Blackwell",
+   "lang": "C++",
+   "stars": 4355,
+   "forks": 855,
+   "today": 616,
+   "period": "today",
+   "contributors": [
+    "jesdga95",
+    "claude",
+    "giveen",
+    "xyehya",
+    "florian862-art"
+   ],
+   "rank": 17,
+   "prev_day": "2026-12-07",
+   "change": "down",
+   "delta": 12,
+   "prev_rank": 5
+  },
+  {
+   "repo": "prometheus/prometheus",
+   "url": "https://github.com/prometheus/prometheus",
+   "desc": "The Prometheus monitoring system and time series database.",
+   "lang": "Go",
+   "stars": 68312,
+   "forks": 11123,
+   "today": 42,
+   "period": "today",
+   "contributors": [
+    "fabxc",
+    "juliusv",
+    "beorn7",
+    "bboreham",
+    "dependabot"
+   ],
+   "rank": 18,
+   "prev_day": "2026-12-07",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "grafana/loki",
+   "url": "https://github.com/grafana/loki",
+   "desc": "Like Prometheus, but for logs.",
+   "lang": "Go",
+   "stars": 29416,
+   "forks": 4247,
+   "today": 28,
+   "period": "today",
+   "contributors": [
+    "renovate",
+    "renovate-sh-app",
+    "JStickler",
+    "chaudum",
+    "cyriltovena"
+   ],
+   "rank": 19,
+   "prev_day": "2026-12-07",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "jackwener/OpenCLI",
+   "url": "https://github.com/jackwener/OpenCLI",
+   "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+   "lang": "JavaScript",
+   "stars": 32529,
+   "forks": 3265,
+   "today": 576,
+   "period": "today",
+   "contributors": [
+    "jackwener",
+    "claude",
+    "Benjamin-eecs",
+    "Astro-Han",
+    "huanghe"
+   ],
+   "rank": 20,
+   "prev_day": "2026-12-07",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "desc": "",
+   "lang": "Python",
+   "stars": 22003,
+   "forks": 3267,
+   "today": 241,
+   "period": "today",
+   "contributors": [
+    "rohitprasad15",
+    "devikaverma",
+    "claude",
+    "rkfshakti",
+    "Ayushdevo"
+   ],
+   "rank": 21,
+   "prev_day": "2026-12-07",
+   "change": "down",
+   "delta": 18,
+   "prev_rank": 3
+  }
+ ]
+}
