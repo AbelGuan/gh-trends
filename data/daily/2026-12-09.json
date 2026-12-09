@@ -1,0 +1,393 @@
+{
+ "date": "2026-12-09",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-09 20:36:40",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-08",
+ "dropped": [
+  {
+   "repo": "helm/helm",
+   "url": "https://github.com/helm/helm",
+   "rank": 2,
+   "stars": 30647,
+   "today": 17
+  },
+  {
+   "repo": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "rank": 3,
+   "stars": 9563,
+   "today": 1704
+  },
+  {
+   "repo": "prettier/prettier",
+   "url": "https://github.com/prettier/prettier",
+   "rank": 5,
+   "stars": 52533,
+   "today": 17
+  },
+  {
+   "repo": "fluxcd/flux2",
+   "url": "https://github.com/fluxcd/flux2",
+   "rank": 6,
+   "stars": 8600,
+   "today": 5
+  },
+  {
+   "repo": "rohitg00/ai-engineering-from-scratch",
+   "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+   "rank": 7,
+   "stars": 82133,
+   "today": 219
+  },
+  {
+   "repo": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "rank": 8,
+   "stars": 21159,
+   "today": 1182
+  },
+  {
+   "repo": "nodejs/node",
+   "url": "https://github.com/nodejs/node",
+   "rank": 10,
+   "stars": 123674,
+   "today": 79
+  },
+  {
+   "repo": "goharbor/harbor",
+   "url": "https://github.com/goharbor/harbor",
+   "rank": 15,
+   "stars": 29891,
+   "today": 22
+  },
+  {
+   "repo": "zeux/meshoptimizer",
+   "url": "https://github.com/zeux/meshoptimizer",
+   "rank": 16,
+   "stars": 9225,
+   "today": 60
+  },
+  {
+   "repo": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "rank": 17,
+   "stars": 4355,
+   "today": 616
+  },
+  {
+   "repo": "prometheus/prometheus",
+   "url": "https://github.com/prometheus/prometheus",
+   "rank": 18,
+   "stars": 68312,
+   "today": 42
+  },
+  {
+   "repo": "grafana/loki",
+   "url": "https://github.com/grafana/loki",
+   "rank": 19,
+   "stars": 29416,
+   "today": 28
+  },
+  {
+   "repo": "jackwener/OpenCLI",
+   "url": "https://github.com/jackwener/OpenCLI",
+   "rank": 20,
+   "stars": 32529,
+   "today": 576
+  },
+  {
+   "repo": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "rank": 21,
+   "stars": 22003,
+   "today": 241
+  }
+ ],
+ "items": [
+  {
+   "repo": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "desc": "Chrome DevTools for coding agents",
+   "lang": "TypeScript",
+   "stars": 62607,
+   "forks": 5276,
+   "today": 577,
+   "period": "today",
+   "contributors": [
+    "OrKoN",
+    "dependabot",
+    "Lightning00Blade",
+    "yulunz",
+    "browser-automation-bot"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-08",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 1
+  },
+  {
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "lang": "Rust",
+   "stars": 14039,
+   "forks": 1182,
+   "today": 1585,
+   "period": "today",
+   "contributors": [
+    "anerli",
+    "thrgreenwald",
+    "github-actions",
+    "claude",
+    "ambikeesshh"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-08",
+   "change": "up",
+   "delta": -9,
+   "prev_rank": 11
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 9514,
+   "forks": 1861,
+   "today": 602,
+   "period": "today",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "claude",
+    "ChazyTheBest",
+    "dependabot"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-08",
+   "change": "up",
+   "delta": -9,
+   "prev_rank": 12
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "lang": "Python",
+   "stars": 82690,
+   "forks": 7959,
+   "today": 344,
+   "period": "today",
+   "contributors": [
+    "danielhanchen",
+    "pre-commit-ci",
+    "shimmyshimmer",
+    "NilayYadav",
+    "rolandtannous"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-08",
+   "change": "up",
+   "delta": -9,
+   "prev_rank": 13
+  },
+  {
+   "repo": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "desc": "Hindsight: Agent Memory That Learns",
+   "lang": "Python",
+   "stars": 66956,
+   "forks": 7886,
+   "today": 1563,
+   "period": "today",
+   "contributors": [
+    "nicoloboschi",
+    "benfrank241",
+    "cdbartholomew",
+    "claude",
+    "r266-tech"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-08",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "ruvnet/ruflo",
+   "url": "https://github.com/ruvnet/ruflo",
+   "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+   "lang": "TypeScript",
+   "stars": 83628,
+   "forks": 9876,
+   "today": 470,
+   "period": "today",
+   "contributors": [
+    "ruvnet",
+    "claude",
+    "rudycelekli",
+    "proffesor-for-testing"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-08",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 4
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "lang": "JavaScript",
+   "stars": 35222,
+   "forks": 2429,
+   "today": 117,
+   "period": "today",
+   "contributors": [
+    "mksglu",
+    "claude",
+    "github-actions",
+    "ipedro",
+    "ousamabenyounes"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-08",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "PurpleDoubleD/locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "lang": "TypeScript",
+   "stars": 5773,
+   "forks": 906,
+   "today": 463,
+   "period": "today",
+   "contributors": [
+    "claude",
+    "PurpleDoubleD",
+    "Kizerfluid",
+    "dependabot",
+    "dorengstearns"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-08",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+   "lang": "Python",
+   "stars": 20292,
+   "forks": 1924,
+   "today": 282,
+   "period": "today",
+   "contributors": [
+    "RockChinQ",
+    "huanghuoguoguo",
+    "multica-agent",
+    "claude",
+    "dadachann"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-08",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "ethanplusai/sellbird",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "desc": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+   "lang": "Python",
+   "stars": 9372,
+   "forks": 1970,
+   "today": 241,
+   "period": "today",
+   "contributors": [
+    "ethanplusai",
+    "claude",
+    "gabrielaoimevbore-beep",
+    "thekasyap",
+    "xiaoheiai4719-collab"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-08",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "rancher/rancher",
+   "url": "https://github.com/rancher/rancher",
+   "desc": "Complete container management platform",
+   "lang": "Go",
+   "stars": 26300,
+   "forks": 3280,
+   "today": 168,
+   "period": "today",
+   "contributors": [
+    "ibuildthecloud",
+    "kinarashah",
+    "dramich",
+    "jakefhyde",
+    "jiaqiluo"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-08",
+   "change": "up",
+   "delta": -3,
+   "prev_rank": 14
+  },
+  {
+   "repo": "XiaomingX/ai-money-maker-handbook",
+   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+   "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+   "lang": "CSS",
+   "stars": 9337,
+   "forks": 865,
+   "today": 217,
+   "period": "today",
+   "contributors": [
+    "github-actions",
+    "XiaomingX"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-08",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "elastic/elasticsearch",
+   "url": "https://github.com/elastic/elasticsearch",
+   "desc": "Free and Open Source, Distributed, RESTful Search Engine",
+   "lang": "Java",
+   "stars": 79200,
+   "forks": 26182,
+   "today": 196,
+   "period": "today",
+   "contributors": [
+    "elasticsearchmachine",
+    "kimchy",
+    "martijnvg",
+    "nik9000",
+    "s1monw"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-08",
+   "change": "down",
+   "delta": 4,
+   "prev_rank": 9
+  }
+ ]
+}
