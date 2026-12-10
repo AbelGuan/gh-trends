@@ -1,0 +1,364 @@
+{
+ "date": "2026-12-10",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-10 23:15:58",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2026-12-09",
+ "dropped": [
+  {
+   "repo": "anthropics/formal-math",
+   "url": "https://github.com/anthropics/formal-math",
+   "rank": 11,
+   "stars": 2353,
+   "today": 804
+  },
+  {
+   "repo": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "rank": 14,
+   "stars": 106595,
+   "today": 4283
+  },
+  {
+   "repo": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "rank": 15,
+   "stars": 82624,
+   "today": 3692
+  }
+ ],
+ "items": [
+  {
+   "repo": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "lang": "TypeScript",
+   "stars": 22345,
+   "forks": 1744,
+   "today": 6157,
+   "period": "this week",
+   "contributors": [
+    "i-subham23",
+    "AbhinRustagi",
+    "claude",
+    "ankit-thesys",
+    "zahlekhan"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-09",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 1
+  },
+  {
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "lang": "Rust",
+   "stars": 15902,
+   "forks": 1314,
+   "today": 4609,
+   "period": "this week",
+   "contributors": [
+    "anerli",
+    "thrgreenwald",
+    "github-actions",
+    "claude",
+    "ambikeesshh"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-09",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 3
+  },
+  {
+   "repo": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "desc": "Local inference engine optimized for NVIDIA Blackwell",
+   "lang": "C++",
+   "stars": 5512,
+   "forks": 1029,
+   "today": 2308,
+   "period": "this week",
+   "contributors": [
+    "jesdga95",
+    "claude",
+    "giveen",
+    "xyehya",
+    "florian862-art"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-09",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 4
+  },
+  {
+   "repo": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "desc": "",
+   "lang": "Python",
+   "stars": 22788,
+   "forks": 3353,
+   "today": 2660,
+   "period": "this week",
+   "contributors": [
+    "rohitprasad15",
+    "devikaverma",
+    "claude",
+    "rkfshakti",
+    "Ayushdevo"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-09",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 5
+  },
+  {
+   "repo": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "lang": "",
+   "stars": 138541,
+   "forks": 15109,
+   "today": 7360,
+   "period": "this week",
+   "contributors": [
+    "necatiozmen",
+    "claude",
+    "omeraplak",
+    "doanbactam",
+    "LeeDoYup"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-09",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 2
+  },
+  {
+   "repo": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "lang": "C++",
+   "stars": 59549,
+   "forks": 6879,
+   "today": 8593,
+   "period": "this week",
+   "contributors": [
+    "Niko1221",
+    "zacharyblasczyk",
+    "LaurentZuijdwijk",
+    "havok2-htwo",
+    "Vop3p"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-09",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 6
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "desc": "Bitcoin Core integration/staging tree",
+   "lang": "C++",
+   "stars": 92305,
+   "forks": 39875,
+   "today": 1541,
+   "period": "this week",
+   "contributors": [
+    "laanwj",
+    "fanquake",
+    "achow101",
+    "sipa",
+    "hebasto"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-09",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 9
+  },
+  {
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": 171973,
+   "forks": 11042,
+   "today": 17969,
+   "period": "this week",
+   "contributors": [
+    "nwparker",
+    "brennanb2025",
+    "AmethystLiang",
+    "OrcaWin",
+    "Jinwoo-H"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-09",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 7
+  },
+  {
+   "repo": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "lang": "Python",
+   "stars": 25340,
+   "forks": 2623,
+   "today": 1097,
+   "period": "this week",
+   "contributors": [
+    "jundot",
+    "claude",
+    "cfbraun",
+    "LXD-8",
+    "github-actions"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-09",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 8
+  },
+  {
+   "repo": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "lang": "TypeScript",
+   "stars": 33596,
+   "forks": 2928,
+   "today": 2562,
+   "period": "this week",
+   "contributors": [
+    "varonix0",
+    "maidul98",
+    "akhilmhdh",
+    "scott-ray-wilson",
+    "sheensantoscapadngan"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-09",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 10
+  },
+  {
+   "repo": "laravel/rust",
+   "url": "https://github.com/laravel/rust",
+   "desc": "Laravel Rust is a full-stack web framework for ambitious applications.",
+   "lang": "TypeScript",
+   "stars": 3084,
+   "forks": 163,
+   "today": 987,
+   "period": "this week",
+   "contributors": [
+    "taylorotwell",
+    "ampagent",
+    "joetannenbaum",
+    "Anthony14FR",
+    "claude"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-09",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "laravel/rust-framework",
+   "url": "https://github.com/laravel/rust-framework",
+   "desc": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+   "lang": "Rust",
+   "stars": 1190,
+   "forks": 274,
+   "today": 366,
+   "period": "this week",
+   "contributors": [
+    "taylorotwell",
+    "ampagent",
+    "sulimanbenhalim",
+    "claude",
+    "AlfonsoCampodonico"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-09",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "ArnasDon/wacrm",
+   "url": "https://github.com/ArnasDon/wacrm",
+   "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+   "lang": "TypeScript",
+   "stars": 4251,
+   "forks": 7821,
+   "today": 1118,
+   "period": "this week",
+   "contributors": [
+    "ArnasDon",
+    "claude",
+    "dependabot",
+    "ivanmercedes",
+    "opastorello"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-09",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 13
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 10455,
+   "forks": 1933,
+   "today": 2642,
+   "period": "this week",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "claude",
+    "ChazyTheBest",
+    "dependabot"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-09",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "lang": "TypeScript",
+   "stars": 22987,
+   "forks": 2710,
+   "today": 1758,
+   "period": "this week",
+   "contributors": [
+    "cursoragent",
+    "poteto",
+    "djiang-jq",
+    "minupalaniappan",
+    "ericzakariasson"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-09",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 12
+  }
+ ]
+}

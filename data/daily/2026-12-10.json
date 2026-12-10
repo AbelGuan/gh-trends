@@ -1,0 +1,316 @@
+{
+ "date": "2026-12-10",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-10 23:15:56",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-09",
+ "dropped": [
+  {
+   "repo": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "rank": 1,
+   "stars": 62607,
+   "today": 577
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "rank": 3,
+   "stars": 9514,
+   "today": 602
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "rank": 4,
+   "stars": 82690,
+   "today": 344
+  },
+  {
+   "repo": "ruvnet/ruflo",
+   "url": "https://github.com/ruvnet/ruflo",
+   "rank": 6,
+   "stars": 83628,
+   "today": 470
+  },
+  {
+   "repo": "ethanplusai/sellbird",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "rank": 10,
+   "stars": 9372,
+   "today": 241
+  },
+  {
+   "repo": "rancher/rancher",
+   "url": "https://github.com/rancher/rancher",
+   "rank": 11,
+   "stars": 26300,
+   "today": 168
+  }
+ ],
+ "items": [
+  {
+   "repo": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "lang": "Python",
+   "stars": 21325,
+   "forks": 1994,
+   "today": 845,
+   "period": "today",
+   "contributors": [
+    "RockChinQ",
+    "huanghuoguoguo",
+    "multica-agent",
+    "claude",
+    "dadachann"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-09",
+   "change": "up",
+   "delta": -8,
+   "prev_rank": 9
+  },
+  {
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "lang": "Rust",
+   "stars": 15902,
+   "forks": 1314,
+   "today": 1750,
+   "period": "today",
+   "contributors": [
+    "anerli",
+    "thrgreenwald",
+    "github-actions",
+    "claude",
+    "ambikeesshh"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-09",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 2
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "lang": "JavaScript",
+   "stars": 35720,
+   "forks": 2449,
+   "today": 438,
+   "period": "today",
+   "contributors": [
+    "mksglu",
+    "claude",
+    "github-actions",
+    "ipedro",
+    "ousamabenyounes"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-09",
+   "change": "up",
+   "delta": -4,
+   "prev_rank": 7
+  },
+  {
+   "repo": "forcedotcom/sf-skills",
+   "url": "https://github.com/forcedotcom/sf-skills",
+   "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+   "lang": "Python",
+   "stars": 1273,
+   "forks": 426,
+   "today": 4,
+   "period": "today",
+   "contributors": [
+    "svc-idee-bot",
+    "actions-user",
+    "hsinghbisht-sfdc",
+    "k-j-kim",
+    "gbockus-sf"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-09",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "lang": "Python",
+   "stars": 269982,
+   "forks": 61645,
+   "today": 376,
+   "period": "today",
+   "contributors": [
+    "teknium1",
+    "kshitijk4poor",
+    "OutThisLife",
+    "c2h5oh",
+    "BearHuddleston"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-09",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "desc": "Hindsight: Agent Memory That Learns",
+   "lang": "Python",
+   "stars": 69301,
+   "forks": 8360,
+   "today": 2236,
+   "period": "today",
+   "contributors": [
+    "nicoloboschi",
+    "benfrank241",
+    "cdbartholomew",
+    "claude",
+    "r266-tech"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-09",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 5
+  },
+  {
+   "repo": "XiaomingX/ai-money-maker-handbook",
+   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+   "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+   "lang": "CSS",
+   "stars": 10678,
+   "forks": 966,
+   "today": 1193,
+   "period": "today",
+   "contributors": [
+    "github-actions",
+    "XiaomingX"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-09",
+   "change": "up",
+   "delta": -5,
+   "prev_rank": 12
+  },
+  {
+   "repo": "zed-industries/gpui",
+   "url": "https://github.com/zed-industries/gpui",
+   "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+   "lang": "Rust",
+   "stars": 4205,
+   "forks": 104,
+   "today": 918,
+   "period": "today",
+   "contributors": [
+    "Veykril",
+    "Anthony-Eid",
+    "reflectronic",
+    "SomeoneToIgnore",
+    "ConradIrwin"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-09",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "lang": "TypeScript",
+   "stars": 92085,
+   "forks": 14419,
+   "today": 104,
+   "period": "today",
+   "contributors": [
+    "koala73",
+    "devin-ai-integration",
+    "claude",
+    "cursoragent",
+    "SebastienMelki"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-09",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "MiniMax-AI/minimax-code",
+   "url": "https://github.com/MiniMax-AI/minimax-code",
+   "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+   "lang": "TypeScript",
+   "stars": 2859,
+   "forks": 355,
+   "today": 200,
+   "period": "today",
+   "contributors": [
+    "hetaoBackend",
+    "SaladDay",
+    "yujiachen-y",
+    "1anZhang",
+    "zephyr-fallow"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-09",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "elastic/elasticsearch",
+   "url": "https://github.com/elastic/elasticsearch",
+   "desc": "Free and Open Source, Distributed, RESTful Search Engine",
+   "lang": "Java",
+   "stars": 79360,
+   "forks": 26192,
+   "today": 233,
+   "period": "today",
+   "contributors": [
+    "elasticsearchmachine",
+    "kimchy",
+    "martijnvg",
+    "nik9000",
+    "s1monw"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-09",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 13
+  },
+  {
+   "repo": "PurpleDoubleD/locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "lang": "TypeScript",
+   "stars": 6968,
+   "forks": 997,
+   "today": 1094,
+   "period": "today",
+   "contributors": [
+    "claude",
+    "PurpleDoubleD",
+    "Kizerfluid",
+    "dependabot",
+    "dorengstearns"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-09",
+   "change": "down",
+   "delta": 4,
+   "prev_rank": 8
+  }
+ ]
+}
