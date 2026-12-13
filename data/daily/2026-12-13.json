@@ -1,0 +1,317 @@
+{
+ "date": "2026-12-13",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-13 22:20:36",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-12",
+ "dropped": [
+  {
+   "repo": "zed-industries/gpui",
+   "url": "https://github.com/zed-industries/gpui",
+   "rank": 2,
+   "stars": 5775,
+   "today": 648
+  },
+  {
+   "repo": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "rank": 3,
+   "stars": 23662,
+   "today": 926
+  },
+  {
+   "repo": "BaaRai/ARTEX",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "rank": 4,
+   "stars": 38733,
+   "today": 1501
+  },
+  {
+   "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "rank": 5,
+   "stars": 2157,
+   "today": 108
+  },
+  {
+   "repo": "CopilotKit/OpenBot",
+   "url": "https://github.com/CopilotKit/OpenBot",
+   "rank": 8,
+   "stars": 15373,
+   "today": 223
+  },
+  {
+   "repo": "weave-os/router",
+   "url": "https://github.com/weave-os/router",
+   "rank": 11,
+   "stars": 6186,
+   "today": 293
+  }
+ ],
+ "items": [
+  {
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "lang": "JavaScript",
+   "stars": 38529,
+   "forks": 2752,
+   "today": 1067,
+   "period": "today",
+   "contributors": [
+    "mksglu",
+    "claude",
+    "github-actions",
+    "ipedro",
+    "ousamabenyounes"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-12",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 1
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "lang": "JavaScript",
+   "stars": 211379,
+   "forks": 12646,
+   "today": 1323,
+   "period": "today",
+   "contributors": [
+    "DietrichGebert",
+    "claude",
+    "ousamabenyounes",
+    "Lakshya77089",
+    "dhedhialy"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-12",
+   "change": "up",
+   "delta": -8,
+   "prev_rank": 10
+  },
+  {
+   "repo": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "lang": "JavaScript",
+   "stars": 86710,
+   "forks": 6284,
+   "today": 835,
+   "period": "today",
+   "contributors": [
+    "literally-dan",
+    "CooperSheroy",
+    "kennysarnoski-jarvis"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-12",
+   "change": "up",
+   "delta": -3,
+   "prev_rank": 6
+  },
+  {
+   "repo": "twobirdsfly/Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "lang": "TypeScript",
+   "stars": 10977,
+   "forks": 1376,
+   "today": 1651,
+   "period": "today",
+   "contributors": [
+    "twobirdsfly",
+    "claude",
+    "wym572",
+    "1395490241lhj-code",
+    "rangerTao"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-12",
+   "change": "up",
+   "delta": -8,
+   "prev_rank": 12
+  },
+  {
+   "repo": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "lang": "TypeScript",
+   "stars": 93870,
+   "forks": 14850,
+   "today": 606,
+   "period": "today",
+   "contributors": [
+    "koala73",
+    "devin-ai-integration",
+    "claude",
+    "cursoragent",
+    "SebastienMelki"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-12",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 7
+  },
+  {
+   "repo": "KeygraphHQ/shannon",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "lang": "TypeScript",
+   "stars": 53159,
+   "forks": 6323,
+   "today": 78,
+   "period": "today",
+   "contributors": [
+    "ajmallesh",
+    "ezl-keygraph",
+    "claude",
+    "keygraphVarun",
+    "george-keygraph"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-12",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "AlexsJones/llmfit",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+   "lang": "Rust",
+   "stars": 40032,
+   "forks": 2668,
+   "today": 193,
+   "period": "today",
+   "contributors": [
+    "AlexsJones",
+    "claude",
+    "dependabot",
+    "three-foxes-in-a-trenchcoat",
+    "github-actions"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-12",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "lang": "Python",
+   "stars": 271427,
+   "forks": 62285,
+   "today": 579,
+   "period": "today",
+   "contributors": [
+    "teknium1",
+    "kshitijk4poor",
+    "OutThisLife",
+    "c2h5oh",
+    "BearHuddleston"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-12",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 9
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+   "lang": "Python",
+   "stars": 48916,
+   "forks": 8116,
+   "today": 65,
+   "period": "today",
+   "contributors": [
+    "shiyu-coder",
+    "Luciferbobo",
+    "CharlesJ-ABu",
+    "AnMakc",
+    "randyy179"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-12",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "MervinPraison/PraisonAI",
+   "url": "https://github.com/MervinPraison/PraisonAI",
+   "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+   "lang": "Python",
+   "stars": 10176,
+   "forks": 1808,
+   "today": 27,
+   "period": "today",
+   "contributors": [
+    "MervinPraison",
+    "praisonai-triage-agent",
+    "claude",
+    "github-actions",
+    "claude"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-12",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "antoniaci/blackbird",
+   "url": "https://github.com/antoniaci/blackbird",
+   "desc": "An OSINT tool to search for accounts by username and email in social networks.",
+   "lang": "Python",
+   "stars": 10612,
+   "forks": 1584,
+   "today": 61,
+   "period": "today",
+   "contributors": [
+    "antoniaci",
+    "Pandede",
+    "yutodadil",
+    "Sushant-69x",
+    "tr33n"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-12",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "abhinavxd/libredesk",
+   "url": "https://github.com/abhinavxd/libredesk",
+   "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "lang": "Go",
+   "stars": 3892,
+   "forks": 454,
+   "today": 169,
+   "period": "today",
+   "contributors": [
+    "abhinavxd",
+    "dependabot",
+    "csr4422",
+    "jleroy",
+    "Gumbraise"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-12",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
