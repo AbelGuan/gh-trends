@@ -1,0 +1,355 @@
+{
+ "date": "2026-12-14",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-14 23:30:18",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2026-12-13",
+ "dropped": [
+  {
+   "repo": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "rank": 13,
+   "stars": 33974,
+   "today": 2254
+  },
+  {
+   "repo": "jackwener/OpenCLI",
+   "url": "https://github.com/jackwener/OpenCLI",
+   "rank": 15,
+   "stars": 33280,
+   "today": 1509
+  }
+ ],
+ "items": [
+  {
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "lang": "Rust",
+   "stars": 19427,
+   "forks": 1642,
+   "today": 8800,
+   "period": "this week",
+   "contributors": [
+    "anerli",
+    "thrgreenwald",
+    "github-actions",
+    "claude",
+    "ambikeesshh"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-13",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 1
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "lang": "JavaScript",
+   "stars": 40030,
+   "forks": 2832,
+   "today": 3596,
+   "period": "this week",
+   "contributors": [
+    "mksglu",
+    "claude",
+    "github-actions",
+    "ipedro",
+    "ousamabenyounes"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-13",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 4
+  },
+  {
+   "repo": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "lang": "Python",
+   "stars": 24691,
+   "forks": 2566,
+   "today": 4981,
+   "period": "this week",
+   "contributors": [
+    "RockChinQ",
+    "huanghuoguoguo",
+    "multica-agent",
+    "claude",
+    "dadachann"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-13",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 3
+  },
+  {
+   "repo": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "lang": "Python",
+   "stars": 12231,
+   "forks": 1050,
+   "today": 5251,
+   "period": "this week",
+   "contributors": [
+    "RinDig",
+    "claude",
+    "cursoragent"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-13",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 2
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 13278,
+   "forks": 2373,
+   "today": 3924,
+   "period": "this week",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "claude",
+    "ChazyTheBest",
+    "dependabot"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-13",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 6
+  },
+  {
+   "repo": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "desc": "Local inference engine optimized for NVIDIA Blackwell",
+   "lang": "C++",
+   "stars": 7017,
+   "forks": 1176,
+   "today": 3397,
+   "period": "this week",
+   "contributors": [
+    "jesdga95",
+    "claude",
+    "giveen",
+    "xyehya",
+    "florian862-art"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-13",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 5
+  },
+  {
+   "repo": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "lang": "TypeScript",
+   "stars": 94685,
+   "forks": 15015,
+   "today": 2340,
+   "period": "this week",
+   "contributors": [
+    "koala73",
+    "devin-ai-integration",
+    "claude",
+    "cursoragent",
+    "SebastienMelki"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-13",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 9
+  },
+  {
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": 182273,
+   "forks": 11746,
+   "today": 19830,
+   "period": "this week",
+   "contributors": [
+    "nwparker",
+    "brennanb2025",
+    "AmethystLiang",
+    "OrcaWin",
+    "Jinwoo-H"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-13",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 10
+  },
+  {
+   "repo": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "lang": "C++",
+   "stars": 63248,
+   "forks": 7098,
+   "today": 9653,
+   "period": "this week",
+   "contributors": [
+    "Niko1221",
+    "zacharyblasczyk",
+    "LaurentZuijdwijk",
+    "havok2-htwo",
+    "Vop3p"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-13",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 8
+  },
+  {
+   "repo": "PurpleDoubleD/locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "lang": "TypeScript",
+   "stars": 8942,
+   "forks": 1210,
+   "today": 3362,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "PurpleDoubleD",
+    "Kizerfluid",
+    "dependabot",
+    "dorengstearns"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-13",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 12
+  },
+  {
+   "repo": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "lang": "TypeScript",
+   "stars": 23611,
+   "forks": 1644,
+   "today": 4643,
+   "period": "this week",
+   "contributors": [
+    "AbhinRustagi",
+    "i-subham23",
+    "claude",
+    "ankit-thesys",
+    "zahlekhan"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-13",
+   "change": "down",
+   "delta": 4,
+   "prev_rank": 7
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "lang": "Python",
+   "stars": 83979,
+   "forks": 7939,
+   "today": 2418,
+   "period": "this week",
+   "contributors": [
+    "danielhanchen",
+    "pre-commit-ci",
+    "shimmyshimmer",
+    "NilayYadav",
+    "oobabooga"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-13",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 14
+  },
+  {
+   "repo": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "desc": "",
+   "lang": "Python",
+   "stars": 23542,
+   "forks": 3391,
+   "today": 2385,
+   "period": "this week",
+   "contributors": [
+    "rohitprasad15",
+    "devikaverma",
+    "claude",
+    "rkfshakti",
+    "Ayushdevo"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-13",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 11
+  },
+  {
+   "repo": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "desc": "Hindsight: Agent Memory That Learns",
+   "lang": "Python",
+   "stars": 73050,
+   "forks": 9182,
+   "today": 7709,
+   "period": "this week",
+   "contributors": [
+    "nicoloboschi",
+    "benfrank241",
+    "cdbartholomew",
+    "claude",
+    "r266-tech"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-13",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "forcedotcom/sf-skills",
+   "url": "https://github.com/forcedotcom/sf-skills",
+   "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+   "lang": "Python",
+   "stars": 1621,
+   "forks": 569,
+   "today": 404,
+   "period": "this week",
+   "contributors": [
+    "svc-idee-bot",
+    "actions-user",
+    "hsinghbisht-sfdc",
+    "k-j-kim",
+    "gbockus-sf"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-13",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}

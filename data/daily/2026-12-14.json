@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-14",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-14 23:30:17",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-13",
+ "dropped": [
+  {
+   "repo": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "rank": 2,
+   "stars": 211379,
+   "today": 1323
+  },
+  {
+   "repo": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "rank": 3,
+   "stars": 86710,
+   "today": 835
+  },
+  {
+   "repo": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "rank": 5,
+   "stars": 93870,
+   "today": 606
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "rank": 9,
+   "stars": 48916,
+   "today": 65
+  },
+  {
+   "repo": "MervinPraison/PraisonAI",
+   "url": "https://github.com/MervinPraison/PraisonAI",
+   "rank": 10,
+   "stars": 10176,
+   "today": 27
+  },
+  {
+   "repo": "antoniaci/blackbird",
+   "url": "https://github.com/antoniaci/blackbird",
+   "rank": 11,
+   "stars": 10612,
+   "today": 61
+  }
+ ],
+ "items": [
+  {
+   "repo": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "lang": "TypeScript",
+   "stars": 103206,
+   "forks": 9790,
+   "today": 2731,
+   "period": "today",
+   "contributors": [
+    "miguel-heygen",
+    "claude",
+    "vanceingalls",
+    "jrusso1020",
+    "ukimsanov"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-13",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "lang": "JavaScript",
+   "stars": 40030,
+   "forks": 2832,
+   "today": 1524,
+   "period": "today",
+   "contributors": [
+    "mksglu",
+    "claude",
+    "github-actions",
+    "ipedro",
+    "ousamabenyounes"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-13",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 1
+  },
+  {
+   "repo": "abhinavxd/libredesk",
+   "url": "https://github.com/abhinavxd/libredesk",
+   "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "lang": "Go",
+   "stars": 4732,
+   "forks": 625,
+   "today": 773,
+   "period": "today",
+   "contributors": [
+    "abhinavxd",
+    "dependabot",
+    "csr4422",
+    "jleroy",
+    "Gumbraise"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-13",
+   "change": "up",
+   "delta": -9,
+   "prev_rank": 12
+  },
+  {
+   "repo": "horizon-rust/horizon",
+   "url": "https://github.com/horizon-rust/horizon",
+   "desc": "Minecraft 26.3 rewritten in Rust.",
+   "lang": "Rust",
+   "stars": 12480,
+   "forks": 2439,
+   "today": 131,
+   "period": "today",
+   "contributors": [
+    "ludovic111",
+    "claude",
+    "rdbtCVS",
+    "kacpherek",
+    "codex"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-13",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "openai/skills",
+   "url": "https://github.com/openai/skills",
+   "desc": "Skills Catalog for Codex",
+   "lang": "Python",
+   "stars": 29712,
+   "forks": 2155,
+   "today": 99,
+   "period": "today",
+   "contributors": [
+    "dkundel-openai",
+    "gverma-openai",
+    "vb-openai",
+    "ae-openai",
+    "quuu"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-13",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "Alishahryar1/free-claude-code",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+   "lang": "Python",
+   "stars": 79757,
+   "forks": 12385,
+   "today": 500,
+   "period": "today",
+   "contributors": [
+    "Alishahryar1",
+    "claude",
+    "cursoragent",
+    "dependabot",
+    "Tanishq-1"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-13",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "twobirdsfly/Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "lang": "TypeScript",
+   "stars": 14520,
+   "forks": 1857,
+   "today": 3388,
+   "period": "today",
+   "contributors": [
+    "twobirdsfly",
+    "1395490241lhj-code",
+    "claude",
+    "wym572",
+    "rangerTao"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-13",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 4
+  },
+  {
+   "repo": "AlexsJones/llmfit",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+   "lang": "Rust",
+   "stars": 40606,
+   "forks": 2857,
+   "today": 553,
+   "period": "today",
+   "contributors": [
+    "AlexsJones",
+    "claude",
+    "dependabot",
+    "three-foxes-in-a-trenchcoat",
+    "github-actions"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-13",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 7
+  },
+  {
+   "repo": "KeygraphHQ/shannon",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "lang": "TypeScript",
+   "stars": 53865,
+   "forks": 6558,
+   "today": 672,
+   "period": "today",
+   "contributors": [
+    "ajmallesh",
+    "ezl-keygraph",
+    "claude",
+    "keygraphVarun",
+    "george-keygraph"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-13",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 6
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "lang": "Python",
+   "stars": 272079,
+   "forks": 62559,
+   "today": 676,
+   "period": "today",
+   "contributors": [
+    "teknium1",
+    "kshitijk4poor",
+    "OutThisLife",
+    "c2h5oh",
+    "BearHuddleston"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-13",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 8
+  },
+  {
+   "repo": "qbittorrent/qBittorrent",
+   "url": "https://github.com/qbittorrent/qBittorrent",
+   "desc": "qBittorrent BitTorrent client",
+   "lang": "C++",
+   "stars": 42516,
+   "forks": 5105,
+   "today": 40,
+   "period": "today",
+   "contributors": [
+    "Chocobo1",
+    "sledgehammer999",
+    "glassez",
+    "Piccirello",
+    "zeule"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-13",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "openai/openai-cookbook",
+   "url": "https://github.com/openai/openai-cookbook",
+   "desc": "Examples and guides for using the OpenAI API",
+   "lang": "Jupyter Notebook",
+   "stars": 77985,
+   "forks": 13177,
+   "today": 70,
+   "period": "today",
+   "contributors": [
+    "ted-at-openai",
+    "simonpfish",
+    "colin-openai",
+    "logankilpatrick",
+    "kkahadze-oai"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-13",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "Genymobile/scrcpy",
+   "url": "https://github.com/Genymobile/scrcpy",
+   "desc": "Display and control your Android device",
+   "lang": "C",
+   "stars": 157589,
+   "forks": 14443,
+   "today": 165,
+   "period": "today",
+   "contributors": [
+    "rom1v",
+    "yume-chan",
+    "npes87184",
+    "brunoais",
+    "DavidEide"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-13",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
