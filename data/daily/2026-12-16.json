@@ -1,0 +1,310 @@
+{
+ "date": "2026-12-16",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-16 04:12:17",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-14",
+ "dropped": [
+  {
+   "repo": "abhinavxd/libredesk",
+   "url": "https://github.com/abhinavxd/libredesk",
+   "rank": 3,
+   "stars": 4732,
+   "today": 773
+  },
+  {
+   "repo": "openai/skills",
+   "url": "https://github.com/openai/skills",
+   "rank": 5,
+   "stars": 29712,
+   "today": 99
+  },
+  {
+   "repo": "Alishahryar1/free-claude-code",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "rank": 6,
+   "stars": 79757,
+   "today": 500
+  },
+  {
+   "repo": "AlexsJones/llmfit",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "rank": 8,
+   "stars": 40606,
+   "today": 553
+  },
+  {
+   "repo": "KeygraphHQ/shannon",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "rank": 9,
+   "stars": 53865,
+   "today": 672
+  },
+  {
+   "repo": "qbittorrent/qBittorrent",
+   "url": "https://github.com/qbittorrent/qBittorrent",
+   "rank": 11,
+   "stars": 42516,
+   "today": 40
+  },
+  {
+   "repo": "openai/openai-cookbook",
+   "url": "https://github.com/openai/openai-cookbook",
+   "rank": 12,
+   "stars": 77985,
+   "today": 70
+  },
+  {
+   "repo": "Genymobile/scrcpy",
+   "url": "https://github.com/Genymobile/scrcpy",
+   "rank": 13,
+   "stars": 157589,
+   "today": 165
+  }
+ ],
+ "items": [
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 15632,
+   "forks": 2802,
+   "today": 1689,
+   "period": "today",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "claude",
+    "ChazyTheBest",
+    "dependabot"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-14",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "lang": "TypeScript",
+   "stars": 106452,
+   "forks": 10069,
+   "today": 3188,
+   "period": "today",
+   "contributors": [
+    "miguel-heygen",
+    "claude",
+    "vanceingalls",
+    "jrusso1020",
+    "ukimsanov"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-14",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 1
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "lang": "Python",
+   "stars": 272905,
+   "forks": 62540,
+   "today": 671,
+   "period": "today",
+   "contributors": [
+    "teknium1",
+    "kshitijk4poor",
+    "OutThisLife",
+    "c2h5oh",
+    "BearHuddleston"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-14",
+   "change": "up",
+   "delta": -7,
+   "prev_rank": 10
+  },
+  {
+   "repo": "horizon-rust/horizon",
+   "url": "https://github.com/horizon-rust/horizon",
+   "desc": "Minecraft 26.3 rewritten in Rust.",
+   "lang": "Rust",
+   "stars": 13830,
+   "forks": 2547,
+   "today": 1215,
+   "period": "today",
+   "contributors": [
+    "ludovic111",
+    "claude",
+    "rdbtCVS",
+    "kacpherek",
+    "codex"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-14",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 4
+  },
+  {
+   "repo": "twobirdsfly/Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "lang": "TypeScript",
+   "stars": 17220,
+   "forks": 2012,
+   "today": 2655,
+   "period": "today",
+   "contributors": [
+    "twobirdsfly",
+    "GdUniverse",
+    "1395490241lhj-code",
+    "claude",
+    "wym572"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-14",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 7
+  },
+  {
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "lang": "Shell",
+   "stars": 338420,
+   "forks": 30202,
+   "today": 589,
+   "period": "today",
+   "contributors": [
+    "obra",
+    "arittr",
+    "claude",
+    "clkao",
+    "arimu1"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-14",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "lang": "JavaScript",
+   "stars": 41067,
+   "forks": 2719,
+   "today": 970,
+   "period": "today",
+   "contributors": [
+    "mksglu",
+    "claude",
+    "github-actions",
+    "ipedro",
+    "ousamabenyounes"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-14",
+   "change": "down",
+   "delta": 5,
+   "prev_rank": 2
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+   "lang": "Python",
+   "stars": 49402,
+   "forks": 8273,
+   "today": 109,
+   "period": "today",
+   "contributors": [
+    "shiyu-coder",
+    "Luciferbobo",
+    "CharlesJ-ABu",
+    "AnMakc",
+    "randyy179"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-14",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": 348111,
+   "forks": 29569,
+   "today": 904,
+   "period": "today",
+   "contributors": [
+    "mattpocock",
+    "claude",
+    "github-actions",
+    "gabimoncha"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-14",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "danieldaeschle/rusty-teams",
+   "url": "https://github.com/danieldaeschle/rusty-teams",
+   "desc": "A fast, native Microsoft Teams chat client.",
+   "lang": "Rust",
+   "stars": 1721,
+   "forks": 206,
+   "today": 616,
+   "period": "today",
+   "contributors": [
+    "danieldaeschle",
+    "claude",
+    "d0dg3r",
+    "cseda-gullivernet",
+    "sedax90"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-14",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "desc": "OpenAI Plugins",
+   "lang": "JavaScript",
+   "stars": 9090,
+   "forks": 1184,
+   "today": 232,
+   "period": "today",
+   "contributors": [
+    "cching-openai",
+    "ashwinm-oai",
+    "Aismit",
+    "vb-openai",
+    "gverma-openai"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-14",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}

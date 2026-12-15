@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-16",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-16 04:12:19",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2026-12-14",
+ "dropped": [
+  {
+   "repo": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "rank": 9,
+   "stars": 63248,
+   "today": 9653
+  },
+  {
+   "repo": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "rank": 11,
+   "stars": 23611,
+   "today": 4643
+  },
+  {
+   "repo": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "rank": 13,
+   "stars": 23542,
+   "today": 2385
+  }
+ ],
+ "items": [
+  {
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "lang": "JavaScript",
+   "stars": 41067,
+   "forks": 2719,
+   "today": 4998,
+   "period": "this week",
+   "contributors": [
+    "mksglu",
+    "claude",
+    "github-actions",
+    "ipedro",
+    "ousamabenyounes"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-14",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 2
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 15627,
+   "forks": 2802,
+   "today": 4770,
+   "period": "this week",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "claude",
+    "ChazyTheBest",
+    "dependabot"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-14",
+   "change": "up",
+   "delta": -3,
+   "prev_rank": 5
+  },
+  {
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "lang": "Rust",
+   "stars": 20389,
+   "forks": 1681,
+   "today": 8440,
+   "period": "this week",
+   "contributors": [
+    "anerli",
+    "thrgreenwald",
+    "github-actions",
+    "claude",
+    "ambikeesshh"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-14",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 1
+  },
+  {
+   "repo": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "lang": "Python",
+   "stars": 25020,
+   "forks": 2345,
+   "today": 5089,
+   "period": "this week",
+   "contributors": [
+    "RockChinQ",
+    "huanghuoguoguo",
+    "multica-agent",
+    "claude",
+    "dadachann"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-14",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 3
+  },
+  {
+   "repo": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "lang": "TypeScript",
+   "stars": 94966,
+   "forks": 14771,
+   "today": 3140,
+   "period": "this week",
+   "contributors": [
+    "koala73",
+    "devin-ai-integration",
+    "claude",
+    "cursoragent",
+    "SebastienMelki"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-14",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 7
+  },
+  {
+   "repo": "PurpleDoubleD/locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "lang": "TypeScript",
+   "stars": 9318,
+   "forks": 1198,
+   "today": 3737,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "PurpleDoubleD",
+    "Kizerfluid",
+    "dependabot",
+    "dorengstearns"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-14",
+   "change": "up",
+   "delta": -4,
+   "prev_rank": 10
+  },
+  {
+   "repo": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "lang": "Python",
+   "stars": 12688,
+   "forks": 1071,
+   "today": 4326,
+   "period": "this week",
+   "contributors": [
+    "RinDig",
+    "claude",
+    "cursoragent"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-14",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 4
+  },
+  {
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": 185728,
+   "forks": 11946,
+   "today": 20076,
+   "period": "this week",
+   "contributors": [
+    "nwparker",
+    "brennanb2025",
+    "AmethystLiang",
+    "OrcaWin",
+    "Jinwoo-H"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-14",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 8
+  },
+  {
+   "repo": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "desc": "Local inference engine optimized for NVIDIA Blackwell",
+   "lang": "C++",
+   "stars": 7358,
+   "forks": 1215,
+   "today": 3262,
+   "period": "this week",
+   "contributors": [
+    "jesdga95",
+    "claude",
+    "giveen",
+    "xyehya",
+    "florian862-art"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-14",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 6
+  },
+  {
+   "repo": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "desc": "Hindsight: Agent Memory That Learns",
+   "lang": "Python",
+   "stars": 73654,
+   "forks": 9133,
+   "today": 8313,
+   "period": "this week",
+   "contributors": [
+    "nicoloboschi",
+    "benfrank241",
+    "cdbartholomew",
+    "claude",
+    "r266-tech"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-14",
+   "change": "up",
+   "delta": -4,
+   "prev_rank": 14
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "desc": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "lang": "Python",
+   "stars": 84191,
+   "forks": 7938,
+   "today": 2133,
+   "period": "this week",
+   "contributors": [
+    "danielhanchen",
+    "pre-commit-ci",
+    "shimmyshimmer",
+    "NilayYadav",
+    "oobabooga"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-14",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 12
+  },
+  {
+   "repo": "forcedotcom/sf-skills",
+   "url": "https://github.com/forcedotcom/sf-skills",
+   "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+   "lang": "Python",
+   "stars": 1666,
+   "forks": 473,
+   "today": 412,
+   "period": "this week",
+   "contributors": [
+    "svc-idee-bot",
+    "actions-user",
+    "hsinghbisht-sfdc",
+    "k-j-kim",
+    "gbockus-sf"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-14",
+   "change": "up",
+   "delta": -3,
+   "prev_rank": 15
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "lang": "Python",
+   "stars": 272904,
+   "forks": 62540,
+   "today": 3465,
+   "period": "this week",
+   "contributors": [
+    "teknium1",
+    "kshitijk4poor",
+    "OutThisLife",
+    "c2h5oh",
+    "BearHuddleston"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-14",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "flectar/mail",
+   "url": "https://github.com/flectar/mail",
+   "desc": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+   "lang": "Rust",
+   "stars": 4751,
+   "forks": 325,
+   "today": 1889,
+   "period": "this week",
+   "contributors": [
+    "iamdarkle",
+    "springmin",
+    "MoeShinX",
+    "weblate",
+    "claude"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-14",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "lang": "JavaScript",
+   "stars": 213820,
+   "forks": 12686,
+   "today": 6790,
+   "period": "this week",
+   "contributors": [
+    "DietrichGebert",
+    "claude",
+    "ousamabenyounes",
+    "Lakshya77089",
+    "dhedhialy"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-14",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
