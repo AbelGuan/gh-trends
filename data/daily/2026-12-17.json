@@ -1,0 +1,272 @@
+{
+ "date": "2026-12-17",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-17 15:05:29",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-16",
+ "dropped": [],
+ "items": [
+  {
+   "repo": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "desc": "OpenAI Plugins",
+   "lang": "JavaScript",
+   "stars": 10449,
+   "forks": 1282,
+   "today": 620,
+   "period": "today",
+   "contributors": [
+    "cching-openai",
+    "ashwinm-oai",
+    "Aismit",
+    "vb-openai",
+    "gverma-openai"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-16",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 1
+  },
+  {
+   "repo": "danieldaeschle/rusty-teams",
+   "url": "https://github.com/danieldaeschle/rusty-teams",
+   "desc": "A fast, native Microsoft Teams chat client.",
+   "lang": "Rust",
+   "stars": 2753,
+   "forks": 298,
+   "today": 825,
+   "period": "today",
+   "contributors": [
+    "danieldaeschle",
+    "claude",
+    "d0dg3r",
+    "cseda-gullivernet",
+    "sedax90"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-16",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 2
+  },
+  {
+   "repo": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "lang": "TypeScript",
+   "stars": 109054,
+   "forks": 10163,
+   "today": 2118,
+   "period": "today",
+   "contributors": [
+    "miguel-heygen",
+    "claude",
+    "jrusso1020",
+    "vanceingalls",
+    "ukimsanov"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-16",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 3
+  },
+  {
+   "repo": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "lang": "HTML",
+   "stars": 71653,
+   "forks": 7049,
+   "today": 753,
+   "period": "today",
+   "contributors": [
+    "claude",
+    "shanraisshan",
+    "claude",
+    "neutmute",
+    "shayangd"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-16",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 4
+  },
+  {
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": 349984,
+   "forks": 29681,
+   "today": 1313,
+   "period": "today",
+   "contributors": [
+    "mattpocock",
+    "claude",
+    "github-actions",
+    "gabimoncha"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-16",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 5
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 18297,
+   "forks": 3142,
+   "today": 2614,
+   "period": "today",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "claude",
+    "ChazyTheBest",
+    "dependabot"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-16",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 6
+  },
+  {
+   "repo": "Zaneris/passenger",
+   "url": "https://github.com/Zaneris/passenger",
+   "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+   "lang": "C#",
+   "stars": 1978,
+   "forks": 143,
+   "today": 523,
+   "period": "today",
+   "contributors": [
+    "claude",
+    "Zaneris",
+    "snow-jallen",
+    "CXRommel",
+    "MangoDevx"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-16",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 7
+  },
+  {
+   "repo": "horizon-rust/horizon",
+   "url": "https://github.com/horizon-rust/horizon",
+   "desc": "Minecraft 26.3 rewritten in Rust.",
+   "lang": "Rust",
+   "stars": 14965,
+   "forks": 2521,
+   "today": 1040,
+   "period": "today",
+   "contributors": [
+    "ludovic111",
+    "claude",
+    "rdbtCVS",
+    "kacpherek",
+    "levzzz5154"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-16",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 8
+  },
+  {
+   "repo": "jamwithai/production-agentic-rag-course",
+   "url": "https://github.com/jamwithai/production-agentic-rag-course",
+   "desc": "",
+   "lang": "Python",
+   "stars": 11042,
+   "forks": 2364,
+   "today": 173,
+   "period": "today",
+   "contributors": [
+    "shantanu156",
+    "MubashirAziz1"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-16",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 9
+  },
+  {
+   "repo": "vllm-project/vllm-ascend",
+   "url": "https://github.com/vllm-project/vllm-ascend",
+   "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+   "lang": "Python",
+   "stars": 3413,
+   "forks": 3057,
+   "today": 6,
+   "period": "today",
+   "contributors": [
+    "wangxiyuan",
+    "zhangxinyuehfad",
+    "Potabk",
+    "MengqingCao",
+    "MrZ20"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-16",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 10
+  },
+  {
+   "repo": "aquasecurity/trivy",
+   "url": "https://github.com/aquasecurity/trivy",
+   "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "lang": "Go",
+   "stars": 40587,
+   "forks": 1073,
+   "today": 48,
+   "period": "today",
+   "contributors": [
+    "knqyf263",
+    "DmitriyLewen",
+    "dependabot",
+    "nikpivkin",
+    "simar7"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-16",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 11
+  },
+  {
+   "repo": "gofiber/fiber",
+   "url": "https://github.com/gofiber/fiber",
+   "desc": "⚡️ Express inspired web framework written in Go",
+   "lang": "Go",
+   "stars": 40776,
+   "forks": 2241,
+   "today": 33,
+   "period": "today",
+   "contributors": [
+    "ReneWerner87",
+    "Fenny",
+    "gaby",
+    "claude",
+    "github-actions"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-16",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 12
+  }
+ ]
+}
