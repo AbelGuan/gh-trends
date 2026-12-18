@@ -1,0 +1,364 @@
+{
+ "date": "2026-12-18",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-18 14:27:07",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2026-12-17",
+ "dropped": [
+  {
+   "repo": "PurpleDoubleD/locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "rank": 8,
+   "stars": 9682,
+   "today": 3813
+  },
+  {
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "rank": 13,
+   "stars": 189919,
+   "today": 19863
+  },
+  {
+   "repo": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "rank": 15,
+   "stars": 13089,
+   "today": 2534
+  }
+ ],
+ "items": [
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 19415,
+   "forks": 3272,
+   "today": 8324,
+   "period": "this week",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "claude",
+    "ChazyTheBest",
+    "dependabot"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-17",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 2
+  },
+  {
+   "repo": "twobirdsfly/Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "lang": "TypeScript",
+   "stars": 19470,
+   "forks": 1991,
+   "today": 13305,
+   "period": "this week",
+   "contributors": [
+    "twobirdsfly",
+    "GdUniverse",
+    "remmylove",
+    "wym572",
+    "yundexinqing"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-17",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 3
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "lang": "JavaScript",
+   "stars": 42226,
+   "forks": 2783,
+   "today": 6461,
+   "period": "this week",
+   "contributors": [
+    "mksglu",
+    "claude",
+    "github-actions",
+    "ipedro",
+    "ousamabenyounes"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-17",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 1
+  },
+  {
+   "repo": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "lang": "Python",
+   "stars": 25658,
+   "forks": 2383,
+   "today": 4378,
+   "period": "this week",
+   "contributors": [
+    "RockChinQ",
+    "huanghuoguoguo",
+    "multica-agent",
+    "claude",
+    "dadachann"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-17",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 4
+  },
+  {
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "lang": "Rust",
+   "stars": 21896,
+   "forks": 1801,
+   "today": 5835,
+   "period": "this week",
+   "contributors": [
+    "anerli",
+    "thrgreenwald",
+    "github-actions",
+    "claude",
+    "RafaelK-F"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-17",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 6
+  },
+  {
+   "repo": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "lang": "TypeScript",
+   "stars": 95471,
+   "forks": 14625,
+   "today": 3418,
+   "period": "this week",
+   "contributors": [
+    "koala73",
+    "devin-ai-integration",
+    "claude",
+    "cursoragent",
+    "SebastienMelki"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-17",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 7
+  },
+  {
+   "repo": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "desc": "OpenAI Plugins",
+   "lang": "JavaScript",
+   "stars": 11535,
+   "forks": 1356,
+   "today": 2209,
+   "period": "this week",
+   "contributors": [
+    "cching-openai",
+    "ashwinm-oai",
+    "Aismit",
+    "vb-openai",
+    "gverma-openai"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-17",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "MiniMax-AI/minimax-code",
+   "url": "https://github.com/MiniMax-AI/minimax-code",
+   "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+   "lang": "TypeScript",
+   "stars": 3791,
+   "forks": 443,
+   "today": 940,
+   "period": "this week",
+   "contributors": [
+    "hetaoBackend",
+    "SaladDay",
+    "yujiachen-y",
+    "1anZhang",
+    "zephyr-fallow"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-17",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 5
+  },
+  {
+   "repo": "KKKKhazix/khazix-skills",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+   "lang": "Python",
+   "stars": 24158,
+   "forks": 2505,
+   "today": 952,
+   "period": "this week",
+   "contributors": [
+    "KKKKhazix",
+    "claude",
+    "0xbillw",
+    "TZPlus",
+    "GGjobs"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-17",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 10
+  },
+  {
+   "repo": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "lang": "HTML",
+   "stars": 72794,
+   "forks": 7114,
+   "today": 2256,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "shanraisshan",
+    "claude",
+    "neutmute",
+    "shayangd"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-17",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "lang": "Python",
+   "stars": 274009,
+   "forks": 62568,
+   "today": 4257,
+   "period": "this week",
+   "contributors": [
+    "teknium1",
+    "kshitijk4poor",
+    "OutThisLife",
+    "c2h5oh",
+    "BearHuddleston"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-17",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 12
+  },
+  {
+   "repo": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "desc": "Local inference engine optimized for NVIDIA Blackwell",
+   "lang": "C++",
+   "stars": 8097,
+   "forks": 1301,
+   "today": 2461,
+   "period": "this week",
+   "contributors": [
+    "jesdga95",
+    "claude",
+    "giveen",
+    "xyehya",
+    "florian862-art"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-17",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 9
+  },
+  {
+   "repo": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "desc": "Hindsight: Agent Memory That Learns",
+   "lang": "Python",
+   "stars": 74608,
+   "forks": 9225,
+   "today": 6103,
+   "period": "this week",
+   "contributors": [
+    "nicoloboschi",
+    "benfrank241",
+    "cdbartholomew",
+    "claude",
+    "r266-tech"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-17",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 14
+  },
+  {
+   "repo": "forcedotcom/sf-skills",
+   "url": "https://github.com/forcedotcom/sf-skills",
+   "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+   "lang": "Python",
+   "stars": 1768,
+   "forks": 476,
+   "today": 506,
+   "period": "this week",
+   "contributors": [
+    "svc-idee-bot",
+    "actions-user",
+    "hsinghbisht-sfdc",
+    "k-j-kim",
+    "gbockus-sf"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-17",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 11
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "lang": "JavaScript",
+   "stars": 215577,
+   "forks": 12644,
+   "today": 7133,
+   "period": "this week",
+   "contributors": [
+    "DietrichGebert",
+    "claude",
+    "ousamabenyounes",
+    "Lakshya77089",
+    "dhedhialy"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-17",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
