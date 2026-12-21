@@ -1,0 +1,363 @@
+{
+ "date": "2026-12-21",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-21 15:06:16",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2026-12-20",
+ "dropped": [
+  {
+   "repo": "zed-industries/gpui",
+   "url": "https://github.com/zed-industries/gpui",
+   "rank": 12,
+   "stars": 8037,
+   "today": 2226
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "rank": 14,
+   "stars": 216775,
+   "today": 6668
+  },
+  {
+   "repo": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "rank": 15,
+   "stars": 8681,
+   "today": 2194
+  }
+ ],
+ "items": [
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 21279,
+   "forks": 3582,
+   "today": 9491,
+   "period": "this week",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "claude",
+    "ChazyTheBest",
+    "dependabot"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-20",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 1
+  },
+  {
+   "repo": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "desc": "OpenAI Plugins",
+   "lang": "JavaScript",
+   "stars": 12511,
+   "forks": 1462,
+   "today": 3746,
+   "period": "this week",
+   "contributors": [
+    "cching-openai",
+    "ashwinm-oai",
+    "Aismit",
+    "vb-openai",
+    "gverma-openai"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-20",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 3
+  },
+  {
+   "repo": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "lang": "HTML",
+   "stars": 74559,
+   "forks": 7220,
+   "today": 4495,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "shanraisshan",
+    "claude",
+    "neutmute",
+    "shayangd"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-20",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 5
+  },
+  {
+   "repo": "twobirdsfly/Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "lang": "TypeScript",
+   "stars": 22156,
+   "forks": 2199,
+   "today": 10070,
+   "period": "this week",
+   "contributors": [
+    "twobirdsfly",
+    "GdUniverse",
+    "remmylove",
+    "sucipnoto5-bit",
+    "wym572"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-20",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 2
+  },
+  {
+   "repo": "Ray-lea/Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "lang": "Rust",
+   "stars": 29864,
+   "forks": 996,
+   "today": 11319,
+   "period": "this week",
+   "contributors": [
+    "Ray-lea",
+    "claude",
+    "bronyaicu",
+    "hayxe1",
+    "digital-bombyx"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-20",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 6
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars": 7469,
+   "forks": 487,
+   "today": 4287,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "Leonxlnx",
+    "ThomasKirst",
+    "mogheess"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-20",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "lang": "JavaScript",
+   "stars": 43403,
+   "forks": 2861,
+   "today": 4725,
+   "period": "this week",
+   "contributors": [
+    "mksglu",
+    "claude",
+    "github-actions",
+    "ipedro",
+    "ousamabenyounes"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-20",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 4
+  },
+  {
+   "repo": "abhinavxd/libredesk",
+   "url": "https://github.com/abhinavxd/libredesk",
+   "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "lang": "Go",
+   "stars": 5644,
+   "forks": 522,
+   "today": 1662,
+   "period": "this week",
+   "contributors": [
+    "abhinavxd",
+    "dependabot",
+    "csr4422",
+    "jleroy",
+    "Gumbraise"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-20",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+   "lang": "Python",
+   "stars": 7503,
+   "forks": 743,
+   "today": 2090,
+   "period": "this week",
+   "contributors": [
+    "philschmid",
+    "markmcd",
+    "Giom-V",
+    "gemini-code-assist",
+    "thorwebdev"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-20",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 11
+  },
+  {
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "lang": "Rust",
+   "stars": 23516,
+   "forks": 1980,
+   "today": 4510,
+   "period": "this week",
+   "contributors": [
+    "anerli",
+    "thrgreenwald",
+    "github-actions",
+    "claude",
+    "RafaelK-F"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-20",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 8
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "lang": "Python",
+   "stars": 274983,
+   "forks": 62868,
+   "today": 3706,
+   "period": "this week",
+   "contributors": [
+    "teknium1",
+    "kshitijk4poor",
+    "OutThisLife",
+    "c2h5oh",
+    "BearHuddleston"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-20",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 9
+  },
+  {
+   "repo": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "lang": "Python",
+   "stars": 26432,
+   "forks": 2472,
+   "today": 1952,
+   "period": "this week",
+   "contributors": [
+    "RockChinQ",
+    "huanghuoguoguo",
+    "multica-agent",
+    "claude",
+    "dadachann"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-20",
+   "change": "down",
+   "delta": 5,
+   "prev_rank": 7
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+   "lang": "Python",
+   "stars": 50430,
+   "forks": 8274,
+   "today": 1507,
+   "period": "this week",
+   "contributors": [
+    "shiyu-coder",
+    "Luciferbobo",
+    "CharlesJ-ABu",
+    "AnMakc",
+    "randyy179"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-20",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 10
+  },
+  {
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": 354057,
+   "forks": 30009,
+   "today": 7773,
+   "period": "this week",
+   "contributors": [
+    "mattpocock",
+    "claude",
+    "github-actions",
+    "gabimoncha",
+    "shuhuNB515"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-20",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": 200104,
+   "forks": 12965,
+   "today": 19558,
+   "period": "this week",
+   "contributors": [
+    "nwparker",
+    "brennanb2025",
+    "AmethystLiang",
+    "Jinwoo-H",
+    "OrcaWin"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-20",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 13
+  }
+ ]
+}

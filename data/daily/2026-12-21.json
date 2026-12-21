@@ -1,0 +1,345 @@
+{
+ "date": "2026-12-21",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-21 15:06:16",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-20",
+ "dropped": [
+  {
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "rank": 5,
+   "stars": 353226,
+   "today": 1170
+  },
+  {
+   "repo": "commaai/openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "rank": 6,
+   "stars": 66266,
+   "today": 382
+  },
+  {
+   "repo": "NVIDIA/physicsnemo",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "rank": 8,
+   "stars": 4179,
+   "today": 304
+  },
+  {
+   "repo": "0x4m4/hexstrike-ai",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "rank": 10,
+   "stars": 15856,
+   "today": 299
+  },
+  {
+   "repo": "seemoo-lab/openhaystack",
+   "url": "https://github.com/seemoo-lab/openhaystack",
+   "rank": 11,
+   "stars": 15046,
+   "today": 128
+  },
+  {
+   "repo": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "rank": 13,
+   "stars": 7201,
+   "today": 464
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "rank": 14,
+   "stars": 40825,
+   "today": 78
+  }
+ ],
+ "items": [
+  {
+   "repo": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "lang": "Python",
+   "stars": 4805,
+   "forks": 423,
+   "today": 1240,
+   "period": "today",
+   "contributors": [
+    "gaspardzoss",
+    "bednarikjan",
+    "mircom-g",
+    "alexanderwaldin",
+    "winbergs"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-20",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 1
+  },
+  {
+   "repo": "HiveForensics-AI/knolo-core",
+   "url": "https://github.com/HiveForensics-AI/knolo-core",
+   "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "lang": "JavaScript",
+   "stars": 974,
+   "forks": 340,
+   "today": 327,
+   "period": "today",
+   "contributors": [
+    "The3seus",
+    "HiveForensicsAI",
+    "newgodev",
+    "mahdikarray",
+    "Bxsi-ai"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-20",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 4
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars": 7468,
+   "forks": 487,
+   "today": 1369,
+   "period": "today",
+   "contributors": [
+    "claude",
+    "Leonxlnx",
+    "ThomasKirst",
+    "mogheess"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-20",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 2
+  },
+  {
+   "repo": "ag-ui-protocol/ag-ui",
+   "url": "https://github.com/ag-ui-protocol/ag-ui",
+   "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+   "lang": "TypeScript",
+   "stars": 23515,
+   "forks": 2073,
+   "today": 57,
+   "period": "today",
+   "contributors": [
+    "ranst91",
+    "contextablemark",
+    "mme",
+    "claude",
+    "jpr5"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-20",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "url": "https://github.com/1jehuang/jcode",
+   "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "lang": "Rust",
+   "stars": 23213,
+   "forks": 2738,
+   "today": 180,
+   "period": "today",
+   "contributors": [
+    "1jehuang",
+    "github-actions",
+    "claude",
+    "SiavZ",
+    "gdamprint-cmyk"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-20",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "antirez/ds4",
+   "url": "https://github.com/antirez/ds4",
+   "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+   "lang": "C",
+   "stars": 25133,
+   "forks": 2460,
+   "today": 202,
+   "period": "today",
+   "contributors": [
+    "antirez",
+    "kernelpool",
+    "claude",
+    "kyuz0",
+    "ivanfioravanti"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-20",
+   "change": "up",
+   "delta": -3,
+   "prev_rank": 9
+  },
+  {
+   "repo": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "lang": "Python",
+   "stars": 53008,
+   "forks": 7655,
+   "today": 613,
+   "period": "today",
+   "contributors": [
+    "sickn33",
+    "github-actions",
+    "sck000",
+    "WHOISABHISHEKADHIKARI",
+    "claude"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-20",
+   "change": "down",
+   "delta": 4,
+   "prev_rank": 3
+  },
+  {
+   "repo": "google-research/harness2",
+   "url": "https://github.com/google-research/harness2",
+   "desc": "",
+   "lang": "Python",
+   "stars": 31229,
+   "forks": 3097,
+   "today": 352,
+   "period": "today",
+   "contributors": [
+    "rux001",
+    "rudycelekli",
+    "cuizy3",
+    "leo922oel",
+    "anmolg1997"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-20",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "SnailSploit/Claude-Red",
+   "url": "https://github.com/SnailSploit/Claude-Red",
+   "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+   "lang": "Python",
+   "stars": 13117,
+   "forks": 1855,
+   "today": 188,
+   "period": "today",
+   "contributors": [
+    "SnailSploit",
+    "claude",
+    "halilkirazkaya",
+    "LvL23HT",
+    "yogesh-tessl"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-20",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "lang": "Rust",
+   "stars": 11999,
+   "forks": 944,
+   "today": 533,
+   "period": "today",
+   "contributors": [
+    "yujonglee",
+    "ComputelessComputer",
+    "devin-ai-integration",
+    "duckduckhero",
+    "cursoragent"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-20",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 7
+  },
+  {
+   "repo": "immich-app/immich",
+   "url": "https://github.com/immich-app/immich",
+   "desc": "High performance self-hosted photo and video management solution.",
+   "lang": "TypeScript",
+   "stars": 123180,
+   "forks": 7995,
+   "today": 682,
+   "period": "today",
+   "contributors": [
+    "alextran1502",
+    "jrasm91",
+    "renovate",
+    "danieldietzler",
+    "mertalev"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-20",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 12
+  },
+  {
+   "repo": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "desc": "The #1 Open Source Pentest Harness",
+   "lang": "TypeScript",
+   "stars": 3255,
+   "forks": 570,
+   "today": 511,
+   "period": "today",
+   "contributors": [
+    "ananay",
+    "kartikk-k",
+    "claude"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-20",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "debpalash/VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "lang": "Python",
+   "stars": 131960,
+   "forks": 14848,
+   "today": 659,
+   "period": "today",
+   "contributors": [
+    "debpalash",
+    "velixio",
+    "claude",
+    "DeryFerd",
+    "kevin9327"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-20",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
