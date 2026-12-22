@@ -1,0 +1,414 @@
+{
+ "date": "2026-12-22",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-22 15:28:42",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-21",
+ "dropped": [
+  {
+   "repo": "ag-ui-protocol/ag-ui",
+   "url": "https://github.com/ag-ui-protocol/ag-ui",
+   "rank": 4,
+   "stars": 23515,
+   "today": 57
+  },
+  {
+   "repo": "antirez/ds4",
+   "url": "https://github.com/antirez/ds4",
+   "rank": 6,
+   "stars": 25133,
+   "today": 202
+  },
+  {
+   "repo": "google-research/harness2",
+   "url": "https://github.com/google-research/harness2",
+   "rank": 8,
+   "stars": 31229,
+   "today": 352
+  },
+  {
+   "repo": "SnailSploit/Claude-Red",
+   "url": "https://github.com/SnailSploit/Claude-Red",
+   "rank": 9,
+   "stars": 13117,
+   "today": 188
+  },
+  {
+   "repo": "immich-app/immich",
+   "url": "https://github.com/immich-app/immich",
+   "rank": 11,
+   "stars": 123180,
+   "today": 682
+  }
+ ],
+ "items": [
+  {
+   "repo": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "desc": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "lang": "Python",
+   "stars": 53748,
+   "forks": 7730,
+   "today": 753,
+   "period": "today",
+   "contributors": [
+    "sickn33",
+    "github-actions",
+    "sck000",
+    "WHOISABHISHEKADHIKARI",
+    "claude"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-21",
+   "change": "up",
+   "delta": -6,
+   "prev_rank": 7
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars": 9472,
+   "forks": 596,
+   "today": 1926,
+   "period": "today",
+   "contributors": [
+    "claude",
+    "Leonxlnx",
+    "ThomasKirst",
+    "mogheess"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-21",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 3
+  },
+  {
+   "repo": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "lang": "Python",
+   "stars": 7297,
+   "forks": 641,
+   "today": 1839,
+   "period": "today",
+   "contributors": [
+    "gaspardzoss",
+    "bednarikjan",
+    "mircom-g",
+    "alexanderwaldin",
+    "winbergs"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-21",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 1
+  },
+  {
+   "repo": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "desc": "The #1 Open Source Pentest Harness",
+   "lang": "TypeScript",
+   "stars": 4395,
+   "forks": 704,
+   "today": 1134,
+   "period": "today",
+   "contributors": [
+    "ananay",
+    "kartikk-k",
+    "claude"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-21",
+   "change": "up",
+   "delta": -8,
+   "prev_rank": 12
+  },
+  {
+   "repo": "debpalash/VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "lang": "Python",
+   "stars": 133625,
+   "forks": 15005,
+   "today": 1640,
+   "period": "today",
+   "contributors": [
+    "debpalash",
+    "velixio",
+    "claude",
+    "DeryFerd",
+    "kevin9327"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-21",
+   "change": "up",
+   "delta": -8,
+   "prev_rank": 13
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "lang": "Rust",
+   "stars": 12792,
+   "forks": 983,
+   "today": 793,
+   "period": "today",
+   "contributors": [
+    "yujonglee",
+    "ComputelessComputer",
+    "devin-ai-integration",
+    "duckduckhero",
+    "cursoragent"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-21",
+   "change": "up",
+   "delta": -4,
+   "prev_rank": 10
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "lang": "Python",
+   "stars": 41945,
+   "forks": 6717,
+   "today": 311,
+   "period": "today",
+   "contributors": [
+    "warren618",
+    "shadowinlife",
+    "he-yufeng",
+    "claude"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-21",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "desc": "the LLM vulnerability scanner",
+   "lang": "Python",
+   "stars": 12120,
+   "forks": 1847,
+   "today": 678,
+   "period": "today",
+   "contributors": [
+    "leondz",
+    "jmartin-tech",
+    "github-actions",
+    "patriciapampanelli",
+    "erickgalinkin"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-21",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "scenario-labs/skills",
+   "url": "https://github.com/scenario-labs/skills",
+   "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+   "lang": "Python",
+   "stars": 5859,
+   "forks": 546,
+   "today": 115,
+   "period": "today",
+   "contributors": [
+    "hervenivon",
+    "claude",
+    "codex",
+    "joanbanbury",
+    "gh-actions-token-retriever-public"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-21",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "lang": "JavaScript",
+   "stars": 326462,
+   "forks": 47671,
+   "today": 616,
+   "period": "today",
+   "contributors": [
+    "affaan-m",
+    "haelyra",
+    "claude",
+    "montjeffrey",
+    "dependabot"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-21",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "url": "https://github.com/1jehuang/jcode",
+   "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "lang": "Rust",
+   "stars": 23545,
+   "forks": 2766,
+   "today": 442,
+   "period": "today",
+   "contributors": [
+    "1jehuang",
+    "github-actions",
+    "claude",
+    "SiavZ",
+    "gdamprint-cmyk"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-21",
+   "change": "down",
+   "delta": 6,
+   "prev_rank": 5
+  },
+  {
+   "repo": "HuskerMinion/techo5",
+   "url": "https://github.com/HuskerMinion/techo5",
+   "desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+   "lang": "Go",
+   "stars": 1834,
+   "forks": 229,
+   "today": 159,
+   "period": "today",
+   "contributors": [
+    "HuskerMinion",
+    "nuno407",
+    "Uthrom",
+    "tioan",
+    "miraassist"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-21",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "HiveForensics-AI/knolo-core",
+   "url": "https://github.com/HiveForensics-AI/knolo-core",
+   "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "lang": "JavaScript",
+   "stars": 1275,
+   "forks": 370,
+   "today": 471,
+   "period": "today",
+   "contributors": [
+    "The3seus",
+    "HiveForensicsAI",
+    "newgodev",
+    "mahdikarray",
+    "Bxsi-ai"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-21",
+   "change": "down",
+   "delta": 11,
+   "prev_rank": 2
+  },
+  {
+   "repo": "anomalyco/rune",
+   "url": "https://github.com/anomalyco/rune",
+   "desc": "Rune: Native UI framework",
+   "lang": "Rust",
+   "stars": 13715,
+   "forks": 614,
+   "today": 221,
+   "period": "today",
+   "contributors": [
+    "Hona",
+    "kitlangton",
+    "opencodejr",
+    "thdxr",
+    "kommander"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-21",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "deepseek-ai/3FS",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "lang": "C++",
+   "stars": 11809,
+   "forks": 1273,
+   "today": 396,
+   "period": "today",
+   "contributors": [
+    "mrin9",
+    "nautaa",
+    "yigitkucuk"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-21",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "ZhuLinsen/daily_stock_analysis",
+   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+   "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+   "lang": "Python",
+   "stars": 78371,
+   "forks": 60303,
+   "today": 137,
+   "period": "today",
+   "contributors": [
+    "ZhuLinsen",
+    "massif-01",
+    "freesme",
+    "Activer007",
+    "birdxs"
+   ],
+   "rank": 16,
+   "prev_day": "2026-12-21",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "MengTo/Skills",
+   "url": "https://github.com/MengTo/Skills",
+   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "lang": "HTML",
+   "stars": 12709,
+   "forks": 1368,
+   "today": 505,
+   "period": "today",
+   "contributors": [
+    "MengTo",
+    "claude",
+    "codex"
+   ],
+   "rank": 17,
+   "prev_day": "2026-12-21",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}

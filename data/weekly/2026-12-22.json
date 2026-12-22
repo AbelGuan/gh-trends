@@ -1,0 +1,331 @@
+{
+ "date": "2026-12-22",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-22 15:28:43",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2026-12-21",
+ "dropped": [
+  {
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "rank": 7,
+   "stars": 43403,
+   "today": 4725
+  },
+  {
+   "repo": "abhinavxd/libredesk",
+   "url": "https://github.com/abhinavxd/libredesk",
+   "rank": 8,
+   "stars": 5644,
+   "today": 1662
+  },
+  {
+   "repo": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "rank": 12,
+   "stars": 26432,
+   "today": 1952
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "rank": 13,
+   "stars": 50430,
+   "today": 1507
+  },
+  {
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "rank": 15,
+   "stars": 200104,
+   "today": 19558
+  }
+ ],
+ "items": [
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 22104,
+   "forks": 3725,
+   "today": 8514,
+   "period": "this week",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "claude",
+    "ChazyTheBest",
+    "dependabot"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-21",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 1
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars": 9470,
+   "forks": 596,
+   "today": 6203,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "Leonxlnx",
+    "ThomasKirst",
+    "mogheess"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-21",
+   "change": "up",
+   "delta": -4,
+   "prev_rank": 6
+  },
+  {
+   "repo": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "desc": "OpenAI Plugins",
+   "lang": "JavaScript",
+   "stars": 12672,
+   "forks": 1485,
+   "today": 3891,
+   "period": "this week",
+   "contributors": [
+    "cching-openai",
+    "ashwinm-oai",
+    "Aismit",
+    "vb-openai",
+    "gverma-openai"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-21",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 2
+  },
+  {
+   "repo": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "lang": "HTML",
+   "stars": 74927,
+   "forks": 7251,
+   "today": 4857,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "shanraisshan",
+    "claude",
+    "neutmute",
+    "shayangd"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-21",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 3
+  },
+  {
+   "repo": "twobirdsfly/Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "lang": "TypeScript",
+   "stars": 23951,
+   "forks": 2346,
+   "today": 9060,
+   "period": "this week",
+   "contributors": [
+    "twobirdsfly",
+    "GdUniverse",
+    "remmylove",
+    "sucipnoto5-bit",
+    "wym572"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-21",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 4
+  },
+  {
+   "repo": "Ray-lea/Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "lang": "Rust",
+   "stars": 31736,
+   "forks": 1059,
+   "today": 11237,
+   "period": "this week",
+   "contributors": [
+    "Ray-lea",
+    "claude",
+    "bronyaicu",
+    "hayxe1",
+    "digital-bombyx"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-21",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 5
+  },
+  {
+   "repo": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+   "lang": "Python",
+   "stars": 7655,
+   "forks": 762,
+   "today": 2247,
+   "period": "this week",
+   "contributors": [
+    "philschmid",
+    "markmcd",
+    "Giom-V",
+    "gemini-code-assist",
+    "thorwebdev"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-21",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 9
+  },
+  {
+   "repo": "deepseek-ai/3FS",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "lang": "C++",
+   "stars": 11809,
+   "forks": 1273,
+   "today": 830,
+   "period": "this week",
+   "contributors": [
+    "mrin9",
+    "nautaa",
+    "yigitkucuk"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-21",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": 354901,
+   "forks": 30046,
+   "today": 7815,
+   "period": "this week",
+   "contributors": [
+    "mattpocock",
+    "claude",
+    "github-actions",
+    "gabimoncha",
+    "shuhuNB515"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-21",
+   "change": "up",
+   "delta": -5,
+   "prev_rank": 14
+  },
+  {
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "lang": "Rust",
+   "stars": 24010,
+   "forks": 2011,
+   "today": 4335,
+   "period": "this week",
+   "contributors": [
+    "anerli",
+    "thrgreenwald",
+    "github-actions",
+    "claude",
+    "RafaelK-F"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-21",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 10
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "lang": "Python",
+   "stars": 275311,
+   "forks": 62982,
+   "today": 3412,
+   "period": "this week",
+   "contributors": [
+    "teknium1",
+    "kshitijk4poor",
+    "OutThisLife",
+    "c2h5oh",
+    "BearHuddleston"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-21",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 11
+  },
+  {
+   "repo": "horizon-rust/horizon",
+   "url": "https://github.com/horizon-rust/horizon",
+   "desc": "Minecraft 26.3 rewritten in Rust.",
+   "lang": "Rust",
+   "stars": 15634,
+   "forks": 2626,
+   "today": 3261,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "ludovic111",
+    "rdbtCVS",
+    "kacpherek",
+    "levzzz5154"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-21",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "lang": "Rust",
+   "stars": 12792,
+   "forks": 983,
+   "today": 2079,
+   "period": "this week",
+   "contributors": [
+    "yujonglee",
+    "ComputelessComputer",
+    "devin-ai-integration",
+    "duckduckhero",
+    "cursoragent"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-21",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
