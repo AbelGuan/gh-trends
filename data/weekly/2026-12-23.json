@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-23",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-23 15:04:32",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2026-12-22",
+ "dropped": [
+  {
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "rank": 10,
+   "stars": 24010,
+   "today": 4335
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "rank": 11,
+   "stars": 275311,
+   "today": 3412
+  }
+ ],
+ "items": [
+  {
+   "repo": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars": 10807,
+   "forks": 669,
+   "today": 8028,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "Leonxlnx",
+    "ThomasKirst",
+    "mogheess"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-22",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 2
+  },
+  {
+   "repo": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "desc": "OpenAI Plugins",
+   "lang": "JavaScript",
+   "stars": 12843,
+   "forks": 1500,
+   "today": 3920,
+   "period": "this week",
+   "contributors": [
+    "cching-openai",
+    "ashwinm-oai",
+    "Aismit",
+    "vb-openai",
+    "gverma-openai"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-22",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 3
+  },
+  {
+   "repo": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "lang": "HTML",
+   "stars": 75259,
+   "forks": 7288,
+   "today": 5211,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "shanraisshan",
+    "claude",
+    "neutmute",
+    "shayangd"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-22",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 4
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 22788,
+   "forks": 3867,
+   "today": 7614,
+   "period": "this week",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "claude",
+    "ChazyTheBest",
+    "dependabot"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-22",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 1
+  },
+  {
+   "repo": "deepseek-ai/3FS",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "lang": "C++",
+   "stars": 12294,
+   "forks": 1297,
+   "today": 1383,
+   "period": "this week",
+   "contributors": [
+    "mrin9",
+    "nautaa",
+    "yigitkucuk"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-22",
+   "change": "up",
+   "delta": -3,
+   "prev_rank": 8
+  },
+  {
+   "repo": "danieldaeschle/rusty-teams",
+   "url": "https://github.com/danieldaeschle/rusty-teams",
+   "desc": "A fast, native Microsoft Teams chat client.",
+   "lang": "Rust",
+   "stars": 3797,
+   "forks": 411,
+   "today": 2253,
+   "period": "this week",
+   "contributors": [
+    "danieldaeschle",
+    "claude",
+    "d0dg3r",
+    "cseda-gullivernet",
+    "sedax90"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-22",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "Ray-lea/Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "lang": "Rust",
+   "stars": 33410,
+   "forks": 1102,
+   "today": 11708,
+   "period": "this week",
+   "contributors": [
+    "Ray-lea",
+    "claude",
+    "bronyaicu",
+    "hayxe1",
+    "digital-bombyx"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-22",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 6
+  },
+  {
+   "repo": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+   "lang": "Python",
+   "stars": 7810,
+   "forks": 774,
+   "today": 2379,
+   "period": "this week",
+   "contributors": [
+    "philschmid",
+    "markmcd",
+    "Giom-V",
+    "gemini-code-assist",
+    "thorwebdev"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-22",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 7
+  },
+  {
+   "repo": "twobirdsfly/Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "lang": "TypeScript",
+   "stars": 24586,
+   "forks": 2390,
+   "today": 7768,
+   "period": "this week",
+   "contributors": [
+    "twobirdsfly",
+    "GdUniverse",
+    "remmylove",
+    "Plastic-time",
+    "sucipnoto5-bit"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-22",
+   "change": "down",
+   "delta": 4,
+   "prev_rank": 5
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "lang": "Rust",
+   "stars": 13427,
+   "forks": 1013,
+   "today": 2823,
+   "period": "this week",
+   "contributors": [
+    "yujonglee",
+    "ComputelessComputer",
+    "devin-ai-integration",
+    "duckduckhero",
+    "cursoragent"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-22",
+   "change": "up",
+   "delta": -3,
+   "prev_rank": 13
+  },
+  {
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": 355667,
+   "forks": 30124,
+   "today": 7707,
+   "period": "this week",
+   "contributors": [
+    "mattpocock",
+    "claude",
+    "github-actions",
+    "gabimoncha",
+    "shuhuNB515"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-22",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 9
+  },
+  {
+   "repo": "commaai/openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "lang": "Python",
+   "stars": 66597,
+   "forks": 11694,
+   "today": 2160,
+   "period": "this week",
+   "contributors": [
+    "adeebshihadeh",
+    "sshane",
+    "deanlee",
+    "pd0wm",
+    "haraschax"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-22",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "desc": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "lang": "Python",
+   "stars": 54356,
+   "forks": 7786,
+   "today": 2515,
+   "period": "this week",
+   "contributors": [
+    "sickn33",
+    "github-actions",
+    "sck000",
+    "WHOISABHISHEKADHIKARI",
+    "claude"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-22",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "horizon-rust/horizon",
+   "url": "https://github.com/horizon-rust/horizon",
+   "desc": "Minecraft 26.3 rewritten in Rust.",
+   "lang": "Rust",
+   "stars": 15830,
+   "forks": 2636,
+   "today": 2217,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "ludovic111",
+    "rdbtCVS",
+    "kacpherek",
+    "levzzz5154"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-22",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 12
+  },
+  {
+   "repo": "0x4m4/hexstrike-ai",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+   "lang": "Python",
+   "stars": 16472,
+   "forks": 3362,
+   "today": 1867,
+   "period": "this week",
+   "contributors": [
+    "0x4m4",
+    "aoxley"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-22",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
