@@ -1,0 +1,630 @@
+{
+ "date": "2026-12-24",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-24 15:18:17",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-23",
+ "dropped": [
+  {
+   "repo": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "rank": 2,
+   "stars": 8499,
+   "today": 2312
+  },
+  {
+   "repo": "deepseek-ai/3FS",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "rank": 3,
+   "stars": 12294,
+   "today": 568
+  },
+  {
+   "repo": "google/skills",
+   "url": "https://github.com/google/skills",
+   "rank": 4,
+   "stars": 26853,
+   "today": 117
+  },
+  {
+   "repo": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "rank": 5,
+   "stars": 54356,
+   "today": 828
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "rank": 6,
+   "stars": 42665,
+   "today": 838
+  },
+  {
+   "repo": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "rank": 7,
+   "stars": 12650,
+   "today": 1025
+  },
+  {
+   "repo": "google-research/harness2",
+   "url": "https://github.com/google-research/harness2",
+   "rank": 8,
+   "stars": 32652,
+   "today": 510
+  },
+  {
+   "repo": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "rank": 10,
+   "stars": 5224,
+   "today": 1089
+  },
+  {
+   "repo": "MengTo/Skills",
+   "url": "https://github.com/MengTo/Skills",
+   "rank": 11,
+   "stars": 13306,
+   "today": 920
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "url": "https://github.com/1jehuang/jcode",
+   "rank": 12,
+   "stars": 23810,
+   "today": 338
+  },
+  {
+   "repo": "twbs/bootstrap",
+   "url": "https://github.com/twbs/bootstrap",
+   "rank": 13,
+   "stars": 175487,
+   "today": 22
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "rank": 15,
+   "stars": 13427,
+   "today": 802
+  },
+  {
+   "repo": "Jakubantalik/transitions.dev",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "rank": 17,
+   "stars": 7613,
+   "today": 127
+  },
+  {
+   "repo": "vitejs/vite",
+   "url": "https://github.com/vitejs/vite",
+   "rank": 18,
+   "stars": 84868,
+   "today": 42
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "rank": 19,
+   "stars": 10807,
+   "today": 1949
+  },
+  {
+   "repo": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "rank": 20,
+   "stars": 100932,
+   "today": 417
+  }
+ ],
+ "items": [
+  {
+   "repo": "mlflow/mlflow",
+   "url": "https://github.com/mlflow/mlflow",
+   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "lang": "Python",
+   "stars": 29810,
+   "forks": 6813,
+   "today": 14,
+   "period": "today",
+   "contributors": [
+    "harupy",
+    "claude",
+    "Copilot",
+    "B-Step62",
+    "mlflow-app"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "pydantic/pydantic",
+   "url": "https://github.com/pydantic/pydantic",
+   "desc": "Data validation using Python type hints",
+   "lang": "Python",
+   "stars": 30308,
+   "forks": 3412,
+   "today": 34,
+   "period": "today",
+   "contributors": [
+    "samuelcolvin",
+    "Viicos",
+    "sydney-runkle",
+    "dependabot",
+    "dmontagu"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "apache/kafka",
+   "url": "https://github.com/apache/kafka",
+   "desc": "Apache Kafka - A distributed event streaming platform",
+   "lang": "Java",
+   "stars": 34504,
+   "forks": 15793,
+   "today": 17,
+   "period": "today",
+   "contributors": [
+    "mjsax",
+    "ijuma",
+    "hachikuji",
+    "dajac",
+    "guozhangwang"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "solidjs/solid",
+   "url": "https://github.com/solidjs/solid",
+   "desc": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+   "lang": "TypeScript",
+   "stars": 37250,
+   "forks": 1265,
+   "today": 1,
+   "period": "today",
+   "contributors": [
+    "ryansolid",
+    "cursoragent",
+    "claude",
+    "brenelz"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "sveltejs/svelte",
+   "url": "https://github.com/sveltejs/svelte",
+   "desc": "web development for the rest of us",
+   "lang": "JavaScript",
+   "stars": 90285,
+   "forks": 5442,
+   "today": 24,
+   "period": "today",
+   "contributors": [
+    "Rich-Harris",
+    "dummdidumm",
+    "Conduitry",
+    "github-actions",
+    "trueadm"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "golang/go",
+   "url": "https://github.com/golang/go",
+   "desc": "The Go programming language",
+   "lang": "Go",
+   "stars": 138449,
+   "forks": 19595,
+   "today": 45,
+   "period": "today",
+   "contributors": [
+    "rsc",
+    "griesemer",
+    "robpike",
+    "ianlancetaylor",
+    "bradfitz"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "dmlc/xgboost",
+   "url": "https://github.com/dmlc/xgboost",
+   "desc": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+   "lang": "C++",
+   "stars": 29208,
+   "forks": 9049,
+   "today": 5,
+   "period": "today",
+   "contributors": [
+    "trivialfis",
+    "tqchen",
+    "chyunsu3",
+    "RAMitchell",
+    "pommedeterresautee"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "vllm-project/vllm",
+   "url": "https://github.com/vllm-project/vllm",
+   "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+   "lang": "Python",
+   "stars": 99472,
+   "forks": 26733,
+   "today": 55,
+   "period": "today",
+   "contributors": [
+    "claude",
+    "vllm-agent",
+    "DarkLight1337",
+    "codex",
+    "mgoin"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "url": "https://github.com/n8n-io/n8n",
+   "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+   "lang": "TypeScript",
+   "stars": 215259,
+   "forks": 61975,
+   "today": 139,
+   "period": "today",
+   "contributors": [
+    "janober",
+    "claude",
+    "ivov",
+    "netroy",
+    "RicardoE105"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "electron/electron",
+   "url": "https://github.com/electron/electron",
+   "desc": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+   "lang": "C++",
+   "stars": 124577,
+   "forks": 18010,
+   "today": 17,
+   "period": "today",
+   "contributors": [
+    "zcbenz",
+    "kevinsawicki",
+    "codebytere",
+    "MarshallOfSound",
+    "nornagon"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "eslint/eslint",
+   "url": "https://github.com/eslint/eslint",
+   "desc": "Find and fix problems in your JavaScript code.",
+   "lang": "JavaScript",
+   "stars": 27796,
+   "forks": 5241,
+   "today": 4,
+   "period": "today",
+   "contributors": [
+    "nzakas",
+    "mdjermanovic",
+    "ilyavolodin",
+    "not-an-aardvark",
+    "mysticatea"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "ruvnet/RuView",
+   "url": "https://github.com/ruvnet/RuView",
+   "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+   "lang": "Rust",
+   "stars": 110225,
+   "forks": 14188,
+   "today": 649,
+   "period": "today",
+   "contributors": [
+    "ruvnet",
+    "claude",
+    "proffesor-for-testing",
+    "aepod",
+    "dependabot"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "gohugoio/hugo",
+   "url": "https://github.com/gohugoio/hugo",
+   "desc": "The world’s fastest framework for building websites.",
+   "lang": "Go",
+   "stars": 90985,
+   "forks": 8495,
+   "today": 14,
+   "period": "today",
+   "contributors": [
+    "bep",
+    "dependabot",
+    "jmooring",
+    "spf13",
+    "anthonyfok"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "lang": "Python",
+   "stars": 168895,
+   "forks": 17629,
+   "today": 1249,
+   "period": "today",
+   "contributors": [
+    "claude",
+    "viettranx",
+    "mrgoonie",
+    "clark-cant",
+    "fivvvvvv"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-23",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 14
+  },
+  {
+   "repo": "mongodb/mongo",
+   "url": "https://github.com/mongodb/mongo",
+   "desc": "The MongoDB Database",
+   "lang": "C++",
+   "stars": 28821,
+   "forks": 5872,
+   "today": 7,
+   "period": "today",
+   "contributors": [
+    "erh",
+    "dwight",
+    "benety",
+    "astaple",
+    "RedBeard0531"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "keycloak/keycloak",
+   "url": "https://github.com/keycloak/keycloak",
+   "desc": "Open Source Identity and Access Management For Modern Applications and Services",
+   "lang": "Java",
+   "stars": 38676,
+   "forks": 9424,
+   "today": 23,
+   "period": "today",
+   "contributors": [
+    "stianst",
+    "dependabot",
+    "patriot1burke",
+    "mposolda",
+    "edewit"
+   ],
+   "rank": 16,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": 8998,
+   "forks": 879,
+   "today": 851,
+   "period": "today",
+   "contributors": [
+    "kalil0321",
+    "claude",
+    "johnson020202",
+    "cursoragent",
+    "itzzdev09"
+   ],
+   "rank": 17,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "NVIDIA/NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "lang": "Python",
+   "stars": 11472,
+   "forks": 950,
+   "today": 2957,
+   "period": "today",
+   "contributors": [
+    "samsat701",
+    "abhipi",
+    "ljoenvidia",
+    "samirn-dev",
+    "sanjsomayajula"
+   ],
+   "rank": 18,
+   "prev_day": "2026-12-23",
+   "change": "down",
+   "delta": 17,
+   "prev_rank": 1
+  },
+  {
+   "repo": "earendil-works/pi",
+   "url": "https://github.com/earendil-works/pi",
+   "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "lang": "TypeScript",
+   "stars": 129091,
+   "forks": 16778,
+   "today": 526,
+   "period": "today",
+   "contributors": [
+    "badlogic",
+    "mitsuhiko",
+    "christianklotz",
+    "davidbrai",
+    "cristinaponcela"
+   ],
+   "rank": 19,
+   "prev_day": "2026-12-23",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 16
+  },
+  {
+   "repo": "appwrite/appwrite",
+   "url": "https://github.com/appwrite/appwrite",
+   "desc": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+   "lang": "TypeScript",
+   "stars": 59299,
+   "forks": 5942,
+   "today": 34,
+   "period": "today",
+   "contributors": [
+    "ChiragAgg5k",
+    "eldadfux",
+    "abnegate",
+    "claude",
+    "HarshMN2345"
+   ],
+   "rank": 20,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "lang": "Go",
+   "stars": 60544,
+   "forks": 4683,
+   "today": 414,
+   "period": "today",
+   "contributors": [
+    "lizhengfeng101",
+    "wu21-web",
+    "chethanuk",
+    "Qiyuanqiii",
+    "stay-foolish-forever"
+   ],
+   "rank": 21,
+   "prev_day": "2026-12-23",
+   "change": "down",
+   "delta": 12,
+   "prev_rank": 9
+  },
+  {
+   "repo": "mrdoob/three.js",
+   "url": "https://github.com/mrdoob/three.js",
+   "desc": "JavaScript 3D Library.",
+   "lang": "JavaScript",
+   "stars": 122414,
+   "forks": 37472,
+   "today": 150,
+   "period": "today",
+   "contributors": [
+    "mrdoob",
+    "Mugen87",
+    "sunag",
+    "alteredq",
+    "WestLangley"
+   ],
+   "rank": 22,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "evanw/esbuild",
+   "url": "https://github.com/evanw/esbuild",
+   "desc": "An extremely fast bundler for the web",
+   "lang": "Go",
+   "stars": 40360,
+   "forks": 1448,
+   "today": 4,
+   "period": "today",
+   "contributors": [
+    "evanw",
+    "rtsao",
+    "magic-akari",
+    "jridgewell",
+    "viankakrisna"
+   ],
+   "rank": 23,
+   "prev_day": "2026-12-23",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
