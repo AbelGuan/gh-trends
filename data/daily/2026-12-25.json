@@ -1,0 +1,529 @@
+{
+ "date": "2026-12-25",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-25 15:35:08",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-24",
+ "dropped": [
+  {
+   "repo": "mlflow/mlflow",
+   "url": "https://github.com/mlflow/mlflow",
+   "rank": 1,
+   "stars": 29810,
+   "today": 14
+  },
+  {
+   "repo": "pydantic/pydantic",
+   "url": "https://github.com/pydantic/pydantic",
+   "rank": 2,
+   "stars": 30308,
+   "today": 34
+  },
+  {
+   "repo": "apache/kafka",
+   "url": "https://github.com/apache/kafka",
+   "rank": 3,
+   "stars": 34504,
+   "today": 17
+  },
+  {
+   "repo": "solidjs/solid",
+   "url": "https://github.com/solidjs/solid",
+   "rank": 4,
+   "stars": 37250,
+   "today": 1
+  },
+  {
+   "repo": "sveltejs/svelte",
+   "url": "https://github.com/sveltejs/svelte",
+   "rank": 5,
+   "stars": 90285,
+   "today": 24
+  },
+  {
+   "repo": "golang/go",
+   "url": "https://github.com/golang/go",
+   "rank": 6,
+   "stars": 138449,
+   "today": 45
+  },
+  {
+   "repo": "dmlc/xgboost",
+   "url": "https://github.com/dmlc/xgboost",
+   "rank": 7,
+   "stars": 29208,
+   "today": 5
+  },
+  {
+   "repo": "vllm-project/vllm",
+   "url": "https://github.com/vllm-project/vllm",
+   "rank": 8,
+   "stars": 99472,
+   "today": 55
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "url": "https://github.com/n8n-io/n8n",
+   "rank": 9,
+   "stars": 215259,
+   "today": 139
+  },
+  {
+   "repo": "electron/electron",
+   "url": "https://github.com/electron/electron",
+   "rank": 10,
+   "stars": 124577,
+   "today": 17
+  },
+  {
+   "repo": "eslint/eslint",
+   "url": "https://github.com/eslint/eslint",
+   "rank": 11,
+   "stars": 27796,
+   "today": 4
+  },
+  {
+   "repo": "ruvnet/RuView",
+   "url": "https://github.com/ruvnet/RuView",
+   "rank": 12,
+   "stars": 110225,
+   "today": 649
+  },
+  {
+   "repo": "gohugoio/hugo",
+   "url": "https://github.com/gohugoio/hugo",
+   "rank": 13,
+   "stars": 90985,
+   "today": 14
+  },
+  {
+   "repo": "mongodb/mongo",
+   "url": "https://github.com/mongodb/mongo",
+   "rank": 15,
+   "stars": 28821,
+   "today": 7
+  },
+  {
+   "repo": "keycloak/keycloak",
+   "url": "https://github.com/keycloak/keycloak",
+   "rank": 16,
+   "stars": 38676,
+   "today": 23
+  },
+  {
+   "repo": "appwrite/appwrite",
+   "url": "https://github.com/appwrite/appwrite",
+   "rank": 20,
+   "stars": 59299,
+   "today": 34
+  },
+  {
+   "repo": "mrdoob/three.js",
+   "url": "https://github.com/mrdoob/three.js",
+   "rank": 22,
+   "stars": 122414,
+   "today": 150
+  },
+  {
+   "repo": "evanw/esbuild",
+   "url": "https://github.com/evanw/esbuild",
+   "rank": 23,
+   "stars": 40360,
+   "today": 4
+  }
+ ],
+ "items": [
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "lang": "Python",
+   "stars": 170641,
+   "forks": 17770,
+   "today": 1251,
+   "period": "today",
+   "contributors": [
+    "claude",
+    "viettranx",
+    "mrgoonie",
+    "clark-cant",
+    "fivvvvvv"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-24",
+   "change": "up",
+   "delta": -13,
+   "prev_rank": 14
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "lang": "JavaScript",
+   "stars": 9639,
+   "forks": 606,
+   "today": 560,
+   "period": "today",
+   "contributors": [
+    "genevieve-h",
+    "philschmid",
+    "bebechien"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-24",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "google/skills",
+   "url": "https://github.com/google/skills",
+   "desc": "Agent Skills for Google products and technologies",
+   "lang": "Python",
+   "stars": 27564,
+   "forks": 2277,
+   "today": 267,
+   "period": "today",
+   "contributors": [
+    "cloud-ix-copybara",
+    "holtskinner",
+    "rsamborski",
+    "martinvarelaj",
+    "helloeve"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-24",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "NVIDIA/NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "lang": "Python",
+   "stars": 12590,
+   "forks": 1076,
+   "today": 1669,
+   "period": "today",
+   "contributors": [
+    "samsat701",
+    "abhipi",
+    "ljoenvidia",
+    "samirn-dev",
+    "sanjsomayajula"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-24",
+   "change": "up",
+   "delta": -14,
+   "prev_rank": 18
+  },
+  {
+   "repo": "earendil-works/pi",
+   "url": "https://github.com/earendil-works/pi",
+   "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "lang": "TypeScript",
+   "stars": 129548,
+   "forks": 16830,
+   "today": 422,
+   "period": "today",
+   "contributors": [
+    "badlogic",
+    "mitsuhiko",
+    "christianklotz",
+    "davidbrai",
+    "cristinaponcela"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-24",
+   "change": "up",
+   "delta": -14,
+   "prev_rank": 19
+  },
+  {
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": 211899,
+   "forks": 13765,
+   "today": 3035,
+   "period": "today",
+   "contributors": [
+    "nwparker",
+    "brennanb2025",
+    "AmethystLiang",
+    "Jinwoo-H",
+    "OrcaWin"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-24",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": 10503,
+   "forks": 978,
+   "today": 986,
+   "period": "today",
+   "contributors": [
+    "kalil0321",
+    "claude",
+    "johnson020202",
+    "cursoragent",
+    "itzzdev09"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-24",
+   "change": "up",
+   "delta": -10,
+   "prev_rank": 17
+  },
+  {
+   "repo": "f/prompts.chat",
+   "url": "https://github.com/f/prompts.chat",
+   "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+   "lang": "MDX",
+   "stars": 181363,
+   "forks": 22939,
+   "today": 127,
+   "period": "today",
+   "contributors": [
+    "f",
+    "devisasari",
+    "giorgiop",
+    "sinansonmez",
+    "ersinkoc"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-24",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "desc": "real time face swap and one-click video deepfake with only a single image",
+   "lang": "Python",
+   "stars": 102161,
+   "forks": 14863,
+   "today": 450,
+   "period": "today",
+   "contributors": [
+    "hacksider",
+    "KRSHH",
+    "kier007",
+    "claude",
+    "maxwbuckley"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-24",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "lang": "Go",
+   "stars": 60976,
+   "forks": 4713,
+   "today": 444,
+   "period": "today",
+   "contributors": [
+    "lizhengfeng101",
+    "wu21-web",
+    "chethanuk",
+    "Qiyuanqiii",
+    "stay-foolish-forever"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-24",
+   "change": "up",
+   "delta": -11,
+   "prev_rank": 21
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+   "lang": "Python",
+   "stars": 65859,
+   "forks": 14392,
+   "today": 75,
+   "period": "today",
+   "contributors": [
+    "ishaan-jaff",
+    "mateo-berri",
+    "devin-ai-integration",
+    "yuneng-berri",
+    "Sameerlite"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-24",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "lang": "Rust",
+   "stars": 14314,
+   "forks": 1056,
+   "today": 373,
+   "period": "today",
+   "contributors": [
+    "yujonglee",
+    "ComputelessComputer",
+    "devin-ai-integration",
+    "duckduckhero",
+    "cursoragent"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-24",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "desc": "Public repository for Agent Skills",
+   "lang": "Python",
+   "stars": 212044,
+   "forks": 24718,
+   "today": 414,
+   "period": "today",
+   "contributors": [
+    "rlancemartin",
+    "klazuka",
+    "claude",
+    "cj-ant",
+    "ericharmeling"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-24",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "lang": "TypeScript",
+   "stars": 111365,
+   "forks": 18402,
+   "today": 1051,
+   "period": "today",
+   "contributors": [
+    "juliusmarminge",
+    "claude",
+    "maria-rcks",
+    "t3dotgg",
+    "only21mil"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-24",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "anthropics/sandbox-runtime",
+   "url": "https://github.com/anthropics/sandbox-runtime",
+   "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+   "lang": "TypeScript",
+   "stars": 8506,
+   "forks": 762,
+   "today": 435,
+   "period": "today",
+   "contributors": [
+    "ig-ant",
+    "elhajjj",
+    "ronleizrowice-ant",
+    "shawnm-anthropic",
+    "ollie-anthropic"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-24",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "pydantic/monty",
+   "url": "https://github.com/pydantic/monty",
+   "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
+   "lang": "Rust",
+   "stars": 9957,
+   "forks": 588,
+   "today": 118,
+   "period": "today",
+   "contributors": [
+    "samuelcolvin",
+    "claude",
+    "davidhewitt",
+    "rewitt94",
+    "jaheba"
+   ],
+   "rank": 16,
+   "prev_day": "2026-12-24",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "lang": "Python",
+   "stars": 17270,
+   "forks": 2491,
+   "today": 361,
+   "period": "today",
+   "contributors": [
+    "Thysrael",
+    "rudycelekli",
+    "claude",
+    "SanderYaz"
+   ],
+   "rank": 17,
+   "prev_day": "2026-12-24",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "x119/OpenIHU",
+   "url": "https://github.com/x119/OpenIHU",
+   "desc": "Take control of your Volvo.",
+   "lang": "Python",
+   "stars": 267,
+   "forks": 54,
+   "today": 37,
+   "period": "today",
+   "contributors": [
+    "x119",
+    "claude"
+   ],
+   "rank": 18,
+   "prev_day": "2026-12-24",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
