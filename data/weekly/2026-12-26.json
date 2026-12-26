@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-26",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-26 15:09:27",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2026-12-25",
+ "dropped": [
+  {
+   "repo": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "rank": 7,
+   "stars": 13104,
+   "today": 2416
+  },
+  {
+   "repo": "commaai/openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "rank": 13,
+   "stars": 66778,
+   "today": 1845
+  }
+ ],
+ "items": [
+  {
+   "repo": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars": 13167,
+   "forks": 818,
+   "today": 9306,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "Leonxlnx",
+    "ThomasKirst",
+    "mogheess"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-25",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 1
+  },
+  {
+   "repo": "deepseek-ai/3FS",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "lang": "C++",
+   "stars": 12829,
+   "forks": 1345,
+   "today": 2137,
+   "period": "this week",
+   "contributors": [
+    "SF-Zhou",
+    "mrin9",
+    "ApacheWang",
+    "nautaa",
+    "yigitkucuk"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-25",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 2
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": 11880,
+   "forks": 1096,
+   "today": 4978,
+   "period": "this week",
+   "contributors": [
+    "kalil0321",
+    "claude",
+    "johnson020202",
+    "cursoragent",
+    "itzzdev09"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-25",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 5
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "lang": "Rust",
+   "stars": 14530,
+   "forks": 1068,
+   "today": 4169,
+   "period": "this week",
+   "contributors": [
+    "yujonglee",
+    "ComputelessComputer",
+    "devin-ai-integration",
+    "cursoragent",
+    "duckduckhero"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-25",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 3
+  },
+  {
+   "repo": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "lang": "HTML",
+   "stars": 75962,
+   "forks": 7339,
+   "today": 2788,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "shanraisshan",
+    "claude",
+    "neutmute",
+    "shayangd"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-25",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 4
+  },
+  {
+   "repo": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "desc": "the LLM vulnerability scanner",
+   "lang": "Python",
+   "stars": 13277,
+   "forks": 1945,
+   "today": 2675,
+   "period": "this week",
+   "contributors": [
+    "leondz",
+    "jmartin-tech",
+    "github-actions",
+    "patriciapampanelli",
+    "erickgalinkin"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-25",
+   "change": "up",
+   "delta": -9,
+   "prev_rank": 15
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "lang": "Python",
+   "stars": 43782,
+   "forks": 6876,
+   "today": 3482,
+   "period": "this week",
+   "contributors": [
+    "warren618",
+    "shadowinlife",
+    "he-yufeng",
+    "claude"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-25",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 9
+  },
+  {
+   "repo": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "desc": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "lang": "Python",
+   "stars": 55096,
+   "forks": 7886,
+   "today": 3351,
+   "period": "this week",
+   "contributors": [
+    "sickn33",
+    "github-actions",
+    "sck000",
+    "WHOISABHISHEKADHIKARI",
+    "claude"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-25",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 10
+  },
+  {
+   "repo": "Ray-lea/Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "lang": "Rust",
+   "stars": 37711,
+   "forks": 1230,
+   "today": 11506,
+   "period": "this week",
+   "contributors": [
+    "Ray-lea",
+    "claude",
+    "bronyaicu",
+    "hayxe1",
+    "digital-bombyx"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-25",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 8
+  },
+  {
+   "repo": "immich-app/immich",
+   "url": "https://github.com/immich-app/immich",
+   "desc": "High performance self-hosted photo and video management solution.",
+   "lang": "TypeScript",
+   "stars": 124156,
+   "forks": 8095,
+   "today": 2295,
+   "period": "this week",
+   "contributors": [
+    "alextran1502",
+    "jrasm91",
+    "renovate",
+    "danieldietzler",
+    "mertalev"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-25",
+   "change": "up",
+   "delta": -4,
+   "prev_rank": 14
+  },
+  {
+   "repo": "anomalyco/rune",
+   "url": "https://github.com/anomalyco/rune",
+   "desc": "Rune: Native UI framework",
+   "lang": "Rust",
+   "stars": 14727,
+   "forks": 685,
+   "today": 2885,
+   "period": "this week",
+   "contributors": [
+    "Hona",
+    "kitlangton",
+    "opencodejr",
+    "thdxr",
+    "kommander"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-25",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 12
+  },
+  {
+   "repo": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+   "lang": "Python",
+   "stars": 8246,
+   "forks": 813,
+   "today": 1810,
+   "period": "this week",
+   "contributors": [
+    "philschmid",
+    "markmcd",
+    "Giom-V",
+    "gemini-code-assist",
+    "thorwebdev"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-25",
+   "change": "down",
+   "delta": 6,
+   "prev_rank": 6
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "url": "https://github.com/1jehuang/jcode",
+   "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "lang": "Rust",
+   "stars": 24110,
+   "forks": 2814,
+   "today": 1435,
+   "period": "this week",
+   "contributors": [
+    "1jehuang",
+    "github-actions",
+    "claude",
+    "SiavZ",
+    "gdamprint-cmyk"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-25",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "0x4m4/hexstrike-ai",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+   "lang": "Python",
+   "stars": 16899,
+   "forks": 3417,
+   "today": 1690,
+   "period": "this week",
+   "contributors": [
+    "0x4m4",
+    "aoxley"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-25",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 11
+  },
+  {
+   "repo": "Jakubantalik/transitions.dev",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "desc": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+   "lang": "HTML",
+   "stars": 8087,
+   "forks": 375,
+   "today": 1047,
+   "period": "this week",
+   "contributors": [
+    "Jakubantalik",
+    "claude",
+    "cursoragent"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-25",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
