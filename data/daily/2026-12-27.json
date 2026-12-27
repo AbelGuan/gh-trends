@@ -1,0 +1,393 @@
+{
+ "date": "2026-12-27",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-27 15:01:12",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-26",
+ "dropped": [
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "rank": 1,
+   "stars": 78405,
+   "today": 2375
+  },
+  {
+   "repo": "mlflow/mlflow",
+   "url": "https://github.com/mlflow/mlflow",
+   "rank": 4,
+   "stars": 30404,
+   "today": 69
+  },
+  {
+   "repo": "Gamer92000/echo-dot-assist",
+   "url": "https://github.com/Gamer92000/echo-dot-assist",
+   "rank": 7,
+   "stars": 3851,
+   "today": 281
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-TUI",
+   "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+   "rank": 8,
+   "stars": 9743,
+   "today": 83
+  },
+  {
+   "repo": "pydantic/monty",
+   "url": "https://github.com/pydantic/monty",
+   "rank": 9,
+   "stars": 10311,
+   "today": 294
+  },
+  {
+   "repo": "armanlife/arman-vpn-client",
+   "url": "https://github.com/armanlife/arman-vpn-client",
+   "rank": 10,
+   "stars": 2610,
+   "today": 340
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "rank": 12,
+   "stars": 66112,
+   "today": 271
+  },
+  {
+   "repo": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "rank": 14,
+   "stars": 112565,
+   "today": 1281
+  }
+ ],
+ "items": [
+  {
+   "repo": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "lang": "Python",
+   "stars": 19970,
+   "forks": 2747,
+   "today": 1276,
+   "period": "today",
+   "contributors": [
+    "Thysrael",
+    "claude",
+    "rudycelekli",
+    "SanderYaz"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-26",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "lang": "Python",
+   "stars": 8246,
+   "forks": 782,
+   "today": 512,
+   "period": "today",
+   "contributors": [
+    "0x0funky",
+    "claude"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-26",
+   "change": "up",
+   "delta": -11,
+   "prev_rank": 13
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "lang": "Python",
+   "stars": 173303,
+   "forks": 17976,
+   "today": 1299,
+   "period": "today",
+   "contributors": [
+    "claude",
+    "viettranx",
+    "mrgoonie",
+    "clark-cant",
+    "fivvvvvv"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-26",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 5
+  },
+  {
+   "repo": "google/or-tools",
+   "url": "https://github.com/google/or-tools",
+   "desc": "Google's Operations Research tools:",
+   "lang": "C++",
+   "stars": 15482,
+   "forks": 2698,
+   "today": 207,
+   "period": "today",
+   "contributors": [
+    "Mizux",
+    "lperron",
+    "gchatelet",
+    "sgatto",
+    "furnon"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-26",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": 13264,
+   "forks": 1214,
+   "today": 1380,
+   "period": "today",
+   "contributors": [
+    "kalil0321",
+    "claude",
+    "johnson020202",
+    "cursoragent",
+    "itzzdev09"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-26",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 6
+  },
+  {
+   "repo": "anthropics/claude-code-action",
+   "url": "https://github.com/anthropics/claude-code-action",
+   "desc": "",
+   "lang": "TypeScript",
+   "stars": 11092,
+   "forks": 2423,
+   "today": 253,
+   "period": "today",
+   "contributors": [
+    "actions-user",
+    "claude",
+    "ashwin-ant",
+    "mhegazy",
+    "ltawfik"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-26",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "lang": "TypeScript",
+   "stars": 26996,
+   "forks": 1757,
+   "today": 938,
+   "period": "today",
+   "contributors": [
+    "AbhinRustagi",
+    "i-subham23",
+    "claude",
+    "ankit-thesys",
+    "zahlekhan"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-26",
+   "change": "up",
+   "delta": -4,
+   "prev_rank": 11
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "lang": "Go",
+   "stars": 62001,
+   "forks": 4806,
+   "today": 433,
+   "period": "today",
+   "contributors": [
+    "lizhengfeng101",
+    "wu21-web",
+    "chethanuk",
+    "Qiyuanqiii",
+    "stay-foolish-forever"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-26",
+   "change": "down",
+   "delta": 5,
+   "prev_rank": 3
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "lang": "JavaScript",
+   "stars": 10912,
+   "forks": 673,
+   "today": 740,
+   "period": "today",
+   "contributors": [
+    "philschmid",
+    "genevieve-h",
+    "bebechien",
+    "ASCCJR"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-26",
+   "change": "down",
+   "delta": 7,
+   "prev_rank": 2
+  },
+  {
+   "repo": "future-agi/future-agi",
+   "url": "https://github.com/future-agi/future-agi",
+   "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+   "lang": "Python",
+   "stars": 6645,
+   "forks": 806,
+   "today": 906,
+   "period": "today",
+   "contributors": [
+    "nik13",
+    "claude",
+    "commitPirate",
+    "NVJKKartik",
+    "khushalsonawat"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-26",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "sergebulaev/linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "lang": "Python",
+   "stars": 7425,
+   "forks": 1126,
+   "today": 71,
+   "period": "today",
+   "contributors": [
+    "claude",
+    "sergebulaev",
+    "dependabot",
+    "Prasadkurapati"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-26",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "meta/astryx",
+   "url": "https://github.com/meta/astryx",
+   "desc": "An open source design system that's fully customizable and agent ready",
+   "lang": "TypeScript",
+   "stars": 37919,
+   "forks": 2881,
+   "today": 183,
+   "period": "today",
+   "contributors": [
+    "github-actions",
+    "cixzhang",
+    "josephfarina",
+    "rubyycheung",
+    "vjeux"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-26",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "RxinnotRstar/Rxinns-video-museum",
+   "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+   "desc": "收录某些奇怪的视频。",
+   "lang": "JavaScript",
+   "stars": 6470,
+   "forks": 395,
+   "today": 930,
+   "period": "today",
+   "contributors": [
+    "RxinnotRstar",
+    "xyss415",
+    "BUGDey",
+    "huangguiniab",
+    "Arctic-Ice67"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-26",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "lang": "Python",
+   "stars": 86560,
+   "forks": 7072,
+   "today": 71,
+   "period": "today",
+   "contributors": [
+    "myhloli",
+    "github-actions",
+    "claude",
+    "Sidney233",
+    "dt-yy"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-26",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "agegr/pi-web",
+   "url": "https://github.com/agegr/pi-web",
+   "desc": "Web UI for the pi coding agent",
+   "lang": "TypeScript",
+   "stars": 9383,
+   "forks": 1424,
+   "today": 157,
+   "period": "today",
+   "contributors": [
+    "claude",
+    "agegr",
+    "shani-singh1",
+    "Zhangs-11",
+    "cursoragent"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-26",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
