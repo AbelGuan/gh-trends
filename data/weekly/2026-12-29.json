@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-29",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-29 16:07:20",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2026-12-28",
+ "dropped": [
+  {
+   "repo": "immich-app/immich",
+   "url": "https://github.com/immich-app/immich",
+   "rank": 13,
+   "stars": 124549,
+   "today": 1863
+  },
+  {
+   "repo": "Ray-lea/Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "rank": 14,
+   "stars": 40635,
+   "today": 11111
+  }
+ ],
+ "items": [
+  {
+   "repo": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "lang": "Python",
+   "stars": 23066,
+   "forks": 2994,
+   "today": 6163,
+   "period": "this week",
+   "contributors": [
+    "Thysrael",
+    "claude",
+    "rudycelekli",
+    "AdithyanandanArun",
+    "arjunbattula17"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-28",
+   "change": "up",
+   "delta": -3,
+   "prev_rank": 4
+  },
+  {
+   "repo": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "lang": "Python",
+   "stars": 11200,
+   "forks": 1031,
+   "today": 5340,
+   "period": "this week",
+   "contributors": [
+    "gaspardzoss",
+    "bednarikjan",
+    "mircom-g",
+    "alexanderwaldin",
+    "winbergs"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-28",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 1
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": 14933,
+   "forks": 1403,
+   "today": 7825,
+   "period": "this week",
+   "contributors": [
+    "kalil0321",
+    "claude",
+    "johnson020202",
+    "maxazure",
+    "cursoragent"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-28",
+   "change": "up",
+   "delta": -3,
+   "prev_rank": 6
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars": 15413,
+   "forks": 973,
+   "today": 6968,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "Leonxlnx",
+    "ThomasKirst",
+    "mogheess"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-28",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 3
+  },
+  {
+   "repo": "deepseek-ai/3FS",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "lang": "C++",
+   "stars": 13070,
+   "forks": 1370,
+   "today": 1672,
+   "period": "this week",
+   "contributors": [
+    "SF-Zhou",
+    "mrin9",
+    "ApacheWang",
+    "nautaa",
+    "yigitkucuk"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-28",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 5
+  },
+  {
+   "repo": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "desc": "The #1 Open Source Pentest Harness",
+   "lang": "TypeScript",
+   "stars": 6544,
+   "forks": 980,
+   "today": 2828,
+   "period": "this week",
+   "contributors": [
+    "ananay",
+    "kartikk-k",
+    "claude",
+    "4evour",
+    "silk-compute"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-28",
+   "change": "down",
+   "delta": 4,
+   "prev_rank": 2
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "lang": "Rust",
+   "stars": 15231,
+   "forks": 1108,
+   "today": 2923,
+   "period": "this week",
+   "contributors": [
+    "yujonglee",
+    "ComputelessComputer",
+    "devin-ai-integration",
+    "cursoragent",
+    "duckduckhero"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-28",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 7
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "lang": "Python",
+   "stars": 44712,
+   "forks": 6984,
+   "today": 3228,
+   "period": "this week",
+   "contributors": [
+    "warren618",
+    "shadowinlife",
+    "he-yufeng",
+    "claude"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-28",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 9
+  },
+  {
+   "repo": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "desc": "real time face swap and one-click video deepfake with only a single image",
+   "lang": "Python",
+   "stars": 103062,
+   "forks": 14945,
+   "today": 2978,
+   "period": "this week",
+   "contributors": [
+    "hacksider",
+    "KRSHH",
+    "kier007",
+    "claude",
+    "maxwbuckley"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-28",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 11
+  },
+  {
+   "repo": "mlflow/mlflow",
+   "url": "https://github.com/mlflow/mlflow",
+   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "lang": "Python",
+   "stars": 30817,
+   "forks": 6877,
+   "today": 1426,
+   "period": "this week",
+   "contributors": [
+    "harupy",
+    "claude",
+    "Copilot",
+    "B-Step62",
+    "mlflow-app"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-28",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 10
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "lang": "Python",
+   "stars": 11629,
+   "forks": 969,
+   "today": 3153,
+   "period": "this week",
+   "contributors": [
+    "0x0funky",
+    "claude"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-28",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "Jakubantalik/transitions.dev",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "desc": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+   "lang": "HTML",
+   "stars": 8623,
+   "forks": 401,
+   "today": 1405,
+   "period": "this week",
+   "contributors": [
+    "Jakubantalik",
+    "claude",
+    "cursoragent"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-28",
+   "change": "up",
+   "delta": -3,
+   "prev_rank": 15
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "lang": "Python",
+   "stars": 175144,
+   "forks": 18129,
+   "today": 8272,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "viettranx",
+    "mrgoonie",
+    "clark-cant",
+    "ryrk1020"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-28",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "desc": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "lang": "Python",
+   "stars": 55844,
+   "forks": 7987,
+   "today": 2473,
+   "period": "this week",
+   "contributors": [
+    "sickn33",
+    "github-actions",
+    "sck000",
+    "WHOISABHISHEKADHIKARI",
+    "claude"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-28",
+   "change": "down",
+   "delta": 6,
+   "prev_rank": 8
+  },
+  {
+   "repo": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "desc": "the LLM vulnerability scanner",
+   "lang": "Python",
+   "stars": 13689,
+   "forks": 1990,
+   "today": 2314,
+   "period": "this week",
+   "contributors": [
+    "leondz",
+    "jmartin-tech",
+    "github-actions",
+    "patriciapampanelli",
+    "erickgalinkin"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-28",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 12
+  }
+ ]
+}
