@@ -1,0 +1,375 @@
+{
+ "date": "2026-12-30",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-30 15:48:40",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2026-12-29",
+ "dropped": [
+  {
+   "repo": "deepseek-ai/3FS",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "rank": 5,
+   "stars": 13070,
+   "today": 1672
+  },
+  {
+   "repo": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "rank": 6,
+   "stars": 6544,
+   "today": 2828
+  },
+  {
+   "repo": "Jakubantalik/transitions.dev",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "rank": 12,
+   "stars": 8623,
+   "today": 1405
+  },
+  {
+   "repo": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "rank": 14,
+   "stars": 55844,
+   "today": 2473
+  },
+  {
+   "repo": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "rank": 15,
+   "stars": 13689,
+   "today": 2314
+  }
+ ],
+ "items": [
+  {
+   "repo": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "lang": "Python",
+   "stars": 24179,
+   "forks": 3115,
+   "today": 7285,
+   "period": "this week",
+   "contributors": [
+    "Thysrael",
+    "claude",
+    "rudycelekli",
+    "AdithyanandanArun",
+    "arjunbattula17"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-29",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 1
+  },
+  {
+   "repo": "NVIDIA/NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "lang": "Python",
+   "stars": 14675,
+   "forks": 1318,
+   "today": 7007,
+   "period": "this week",
+   "contributors": [
+    "samsat701",
+    "abhipi",
+    "ljoenvidia",
+    "samirn-dev",
+    "sanjsomayajula"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-29",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": 15606,
+   "forks": 1453,
+   "today": 8120,
+   "period": "this week",
+   "contributors": [
+    "kalil0321",
+    "claude",
+    "johnson020202",
+    "maxazure",
+    "cursoragent"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-29",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 3
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "lang": "Python",
+   "stars": 13821,
+   "forks": 1120,
+   "today": 5225,
+   "period": "this week",
+   "contributors": [
+    "0x0funky",
+    "claude",
+    "rudycelekli",
+    "AUMANSH",
+    "KaustubhRai-89"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-29",
+   "change": "up",
+   "delta": -7,
+   "prev_rank": 11
+  },
+  {
+   "repo": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "desc": "real time face swap and one-click video deepfake with only a single image",
+   "lang": "Python",
+   "stars": 103348,
+   "forks": 14978,
+   "today": 2906,
+   "period": "this week",
+   "contributors": [
+    "hacksider",
+    "KRSHH",
+    "kier007",
+    "claude",
+    "maxwbuckley"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-29",
+   "change": "up",
+   "delta": -4,
+   "prev_rank": 9
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars": 15982,
+   "forks": 1022,
+   "today": 5743,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "Leonxlnx",
+    "ThomasKirst",
+    "mogheess"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-29",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 4
+  },
+  {
+   "repo": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "lang": "Python",
+   "stars": 11491,
+   "forks": 1060,
+   "today": 3589,
+   "period": "this week",
+   "contributors": [
+    "gaspardzoss",
+    "bednarikjan",
+    "mircom-g",
+    "alexanderwaldin",
+    "winbergs"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-29",
+   "change": "down",
+   "delta": 5,
+   "prev_rank": 2
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "lang": "Python",
+   "stars": 176063,
+   "forks": 18208,
+   "today": 8920,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "viettranx",
+    "mrgoonie",
+    "clark-cant",
+    "ryrk1020"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-29",
+   "change": "up",
+   "delta": -5,
+   "prev_rank": 13
+  },
+  {
+   "repo": "mlflow/mlflow",
+   "url": "https://github.com/mlflow/mlflow",
+   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "lang": "Python",
+   "stars": 30894,
+   "forks": 6870,
+   "today": 1505,
+   "period": "this week",
+   "contributors": [
+    "harupy",
+    "claude",
+    "Copilot",
+    "B-Step62",
+    "mlflow-app"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-29",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 10
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "lang": "Rust",
+   "stars": 15396,
+   "forks": 1117,
+   "today": 2379,
+   "period": "this week",
+   "contributors": [
+    "yujonglee",
+    "ComputelessComputer",
+    "devin-ai-integration",
+    "cursoragent",
+    "duckduckhero"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-29",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 7
+  },
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "lang": "Python",
+   "stars": 130750,
+   "forks": 11725,
+   "today": 6938,
+   "period": "this week",
+   "contributors": [
+    "Panniantong",
+    "claude",
+    "LohseZSai",
+    "remote-controlled-man",
+    "nyxst4ck"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-29",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "Gamer92000/echo-dot-assist",
+   "url": "https://github.com/Gamer92000/echo-dot-assist",
+   "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+   "lang": "C",
+   "stars": 4590,
+   "forks": 413,
+   "today": 1641,
+   "period": "this week",
+   "contributors": [
+    "Gamer92000",
+    "claude",
+    "rafaeljabbour",
+    "Nt-f",
+    "baudneo"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-29",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "sergebulaev/linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "lang": "Python",
+   "stars": 9472,
+   "forks": 1219,
+   "today": 2594,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "sergebulaev",
+    "dependabot",
+    "Prasadkurapati"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-29",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "lang": "Python",
+   "stars": 44921,
+   "forks": 7000,
+   "today": 2686,
+   "period": "this week",
+   "contributors": [
+    "warren618",
+    "shadowinlife",
+    "he-yufeng",
+    "claude"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-29",
+   "change": "down",
+   "delta": 6,
+   "prev_rank": 8
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 30937,
+   "forks": 5441,
+   "today": 7201,
+   "period": "this week",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "cursoragent",
+    "claude",
+    "cursor"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-29",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "date": "2026-12-30",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-30 15:48:40",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-29",
+ "dropped": [
+  {
+   "repo": "NVIDIA/warp",
+   "url": "https://github.com/NVIDIA/warp",
+   "rank": 5,
+   "stars": 8860,
+   "today": 680
+  },
+  {
+   "repo": "lusor-ai/lusor",
+   "url": "https://github.com/lusor-ai/lusor",
+   "rank": 6,
+   "stars": 2884,
+   "today": 920
+  },
+  {
+   "repo": "google/or-tools",
+   "url": "https://github.com/google/or-tools",
+   "rank": 7,
+   "stars": 16748,
+   "today": 605
+  },
+  {
+   "repo": "yushui2022/Moltskin-Browser",
+   "url": "https://github.com/yushui2022/Moltskin-Browser",
+   "rank": 8,
+   "stars": 1907,
+   "today": 532
+  },
+  {
+   "repo": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "rank": 10,
+   "stars": 88711,
+   "today": 1071
+  },
+  {
+   "repo": "sergebulaev/linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "rank": 11,
+   "stars": 9193,
+   "today": 910
+  }
+ ],
+ "items": [
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "lang": "Python",
+   "stars": 13821,
+   "forks": 1120,
+   "today": 2086,
+   "period": "today",
+   "contributors": [
+    "0x0funky",
+    "claude",
+    "rudycelekli",
+    "AUMANSH",
+    "KaustubhRai-89"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-29",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 1
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 30937,
+   "forks": 5441,
+   "today": 2508,
+   "period": "today",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "cursoragent",
+    "claude",
+    "cursor"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-29",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 4
+  },
+  {
+   "repo": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "lang": "Python",
+   "stars": 24179,
+   "forks": 3115,
+   "today": 1197,
+   "period": "today",
+   "contributors": [
+    "Thysrael",
+    "claude",
+    "rudycelekli",
+    "AdithyanandanArun",
+    "arjunbattula17"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-29",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 2
+  },
+  {
+   "repo": "thisnick/agent-wechat",
+   "url": "https://github.com/thisnick/agent-wechat",
+   "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+   "lang": "Rust",
+   "stars": 5537,
+   "forks": 2232,
+   "today": 1877,
+   "period": "today",
+   "contributors": [
+    "thisnick",
+    "claude",
+    "github-actions",
+    "teest114514",
+    "muzi-xiaoren"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-29",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 3
+  },
+  {
+   "repo": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+   "lang": "TypeScript",
+   "stars": 8369,
+   "forks": 623,
+   "today": 295,
+   "period": "today",
+   "contributors": [
+    "shinyobjectz",
+    "claude",
+    "Sarverott",
+    "JimGHTB12",
+    "SirSicard"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-29",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "url": "https://github.com/infiniflow/ragflow",
+   "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+   "lang": "Go",
+   "stars": 96870,
+   "forks": 11879,
+   "today": 280,
+   "period": "today",
+   "contributors": [
+    "cike8899",
+    "KevinHuSh",
+    "JinHai-CN",
+    "chanx88",
+    "wangq8"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-29",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "lang": "Python",
+   "stars": 130750,
+   "forks": 11725,
+   "today": 1676,
+   "period": "today",
+   "contributors": [
+    "Panniantong",
+    "claude",
+    "LohseZSai",
+    "remote-controlled-man",
+    "nyxst4ck"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-29",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 9
+  },
+  {
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": 361358,
+   "forks": 30575,
+   "today": 1134,
+   "period": "today",
+   "contributors": [
+    "mattpocock",
+    "claude",
+    "github-actions",
+    "joelhooks",
+    "shitratgit"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-29",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "lang": "Rust",
+   "stars": 133310,
+   "forks": 8165,
+   "today": 561,
+   "period": "today",
+   "contributors": [
+    "pbakaus",
+    "claude",
+    "abdulwahabone",
+    "github-actions",
+    "cursoragent"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-29",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "HeyPuter/everything",
+   "url": "https://github.com/HeyPuter/everything",
+   "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
+   "lang": "JavaScript",
+   "stars": 18173,
+   "forks": 1731,
+   "today": 692,
+   "period": "today",
+   "contributors": [
+    "jelveh",
+    "claude",
+    "Salazareo",
+    "tokg-venv"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-29",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "lang": "Python",
+   "stars": 277743,
+   "forks": 63868,
+   "today": 390,
+   "period": "today",
+   "contributors": [
+    "teknium1",
+    "kshitijk4poor",
+    "c2h5oh",
+    "OutThisLife",
+    "BearHuddleston"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-29",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
