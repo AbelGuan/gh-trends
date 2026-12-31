@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-31",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-31 15:52:34",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2026-12-30",
+ "dropped": [
+  {
+   "repo": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "rank": 7,
+   "stars": 11491,
+   "today": 3589
+  },
+  {
+   "repo": "mlflow/mlflow",
+   "url": "https://github.com/mlflow/mlflow",
+   "rank": 9,
+   "stars": 30894,
+   "today": 1505
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "rank": 10,
+   "stars": 15396,
+   "today": 2379
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "rank": 14,
+   "stars": 44921,
+   "today": 2686
+  }
+ ],
+ "items": [
+  {
+   "repo": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "lang": "Python",
+   "stars": 24719,
+   "forks": 3181,
+   "today": 8288,
+   "period": "this week",
+   "contributors": [
+    "Thysrael",
+    "claude",
+    "rudycelekli",
+    "AdithyanandanArun",
+    "arjunbattula17"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-30",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 1
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "lang": "Python",
+   "stars": 15221,
+   "forks": 1220,
+   "today": 7338,
+   "period": "this week",
+   "contributors": [
+    "0x0funky",
+    "claude",
+    "hwl668",
+    "freespace8",
+    "rudycelekli"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-30",
+   "change": "up",
+   "delta": -2,
+   "prev_rank": 4
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": 16348,
+   "forks": 1509,
+   "today": 7506,
+   "period": "this week",
+   "contributors": [
+    "kalil0321",
+    "claude",
+    "johnson020202",
+    "maxazure",
+    "cursoragent"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-30",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 3
+  },
+  {
+   "repo": "NVIDIA/NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "lang": "Python",
+   "stars": 15081,
+   "forks": 1372,
+   "today": 4788,
+   "period": "this week",
+   "contributors": [
+    "samsat701",
+    "abhipi",
+    "ljoenvidia",
+    "samirn-dev",
+    "sanjsomayajula"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-30",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 2
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "lang": "Python",
+   "stars": 176904,
+   "forks": 18272,
+   "today": 8594,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "viettranx",
+    "mrgoonie",
+    "clark-cant",
+    "ryrk1020"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-30",
+   "change": "up",
+   "delta": -3,
+   "prev_rank": 8
+  },
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "lang": "Python",
+   "stars": 131466,
+   "forks": 11788,
+   "today": 8092,
+   "period": "this week",
+   "contributors": [
+    "Panniantong",
+    "claude",
+    "LohseZSai",
+    "remote-controlled-man",
+    "nyxst4ck"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-30",
+   "change": "up",
+   "delta": -5,
+   "prev_rank": 11
+  },
+  {
+   "repo": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "lang": "Python",
+   "stars": 90060,
+   "forks": 7243,
+   "today": 3770,
+   "period": "this week",
+   "contributors": [
+    "myhloli",
+    "github-actions",
+    "claude",
+    "Sidney233",
+    "dt-yy"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-30",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "sergebulaev/linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "lang": "Python",
+   "stars": 9667,
+   "forks": 1233,
+   "today": 2790,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "sergebulaev",
+    "dependabot",
+    "Prasadkurapati"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-30",
+   "change": "up",
+   "delta": -5,
+   "prev_rank": 13
+  },
+  {
+   "repo": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "desc": "real time face swap and one-click video deepfake with only a single image",
+   "lang": "Python",
+   "stars": 103634,
+   "forks": 14993,
+   "today": 2399,
+   "period": "this week",
+   "contributors": [
+    "hacksider",
+    "KRSHH",
+    "kier007",
+    "claude",
+    "maxwbuckley"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-30",
+   "change": "down",
+   "delta": 4,
+   "prev_rank": 5
+  },
+  {
+   "repo": "anhao/ai-pose-gallery-zh",
+   "url": "https://github.com/anhao/ai-pose-gallery-zh",
+   "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+   "lang": "TypeScript",
+   "stars": 13504,
+   "forks": 3416,
+   "today": 2377,
+   "period": "this week",
+   "contributors": [
+    "anhao",
+    "H-Bole",
+    "hamr-hub",
+    "claude",
+    "woaibiancheng111"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-30",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "Gamer92000/echo-dot-assist",
+   "url": "https://github.com/Gamer92000/echo-dot-assist",
+   "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+   "lang": "C",
+   "stars": 4733,
+   "forks": 425,
+   "today": 1662,
+   "period": "this week",
+   "contributors": [
+    "Gamer92000",
+    "claude",
+    "rafaeljabbour",
+    "Nt-f",
+    "baudneo"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-30",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 12
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 32512,
+   "forks": 5715,
+   "today": 8483,
+   "period": "this week",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "cursoragent",
+    "claude",
+    "cursor"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-30",
+   "change": "up",
+   "delta": -3,
+   "prev_rank": 15
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars": 16568,
+   "forks": 1064,
+   "today": 5078,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "Leonxlnx",
+    "ThomasKirst",
+    "mogheess"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-30",
+   "change": "down",
+   "delta": 7,
+   "prev_rank": 6
+  }
+ ]
+}

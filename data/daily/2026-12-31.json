@@ -1,0 +1,393 @@
+{
+ "date": "2026-12-31",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2026-12-31 15:52:33",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-30",
+ "dropped": [
+  {
+   "repo": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "rank": 3,
+   "stars": 24179,
+   "today": 1197
+  },
+  {
+   "repo": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "rank": 5,
+   "stars": 8369,
+   "today": 295
+  },
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "rank": 7,
+   "stars": 130750,
+   "today": 1676
+  },
+  {
+   "repo": "HeyPuter/everything",
+   "url": "https://github.com/HeyPuter/everything",
+   "rank": 10,
+   "stars": 18173,
+   "today": 692
+  }
+ ],
+ "items": [
+  {
+   "repo": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "lang": "TypeScript",
+   "stars": 33360,
+   "forks": 3544,
+   "today": 2574,
+   "period": "today",
+   "contributors": [
+    "cursoragent",
+    "poteto",
+    "sahasravellanki1",
+    "djiang-jq",
+    "minupalaniappan"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-30",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "lang": "Python",
+   "stars": 15221,
+   "forks": 1220,
+   "today": 2326,
+   "period": "today",
+   "contributors": [
+    "0x0funky",
+    "claude",
+    "hwl668",
+    "freespace8",
+    "rudycelekli"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-30",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 1
+  },
+  {
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": 362826,
+   "forks": 30677,
+   "today": 1689,
+   "period": "today",
+   "contributors": [
+    "mattpocock",
+    "claude",
+    "github-actions",
+    "joelhooks",
+    "shitratgit"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-30",
+   "change": "up",
+   "delta": -5,
+   "prev_rank": 8
+  },
+  {
+   "repo": "OpenBMB/VoxCPM",
+   "url": "https://github.com/OpenBMB/VoxCPM",
+   "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+   "lang": "Python",
+   "stars": 46962,
+   "forks": 5305,
+   "today": 495,
+   "period": "today",
+   "contributors": [
+    "Labmem-Zhouyx",
+    "a710128",
+    "bcsdcox",
+    "liuxin99",
+    "VoxInstruct"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-30",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "lang": "Rust",
+   "stars": 134310,
+   "forks": 8217,
+   "today": 1065,
+   "period": "today",
+   "contributors": [
+    "pbakaus",
+    "claude",
+    "abdulwahabone",
+    "github-actions",
+    "cursoragent"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-30",
+   "change": "up",
+   "delta": -4,
+   "prev_rank": 9
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 32511,
+   "forks": 5715,
+   "today": 2052,
+   "period": "today",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "cursoragent",
+    "claude",
+    "cursor"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-30",
+   "change": "down",
+   "delta": 4,
+   "prev_rank": 2
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "url": "https://github.com/infiniflow/ragflow",
+   "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+   "lang": "Go",
+   "stars": 97379,
+   "forks": 11929,
+   "today": 635,
+   "period": "today",
+   "contributors": [
+    "cike8899",
+    "KevinHuSh",
+    "JinHai-CN",
+    "chanx88",
+    "wangq8"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-30",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 6
+  },
+  {
+   "repo": "thisnick/agent-wechat",
+   "url": "https://github.com/thisnick/agent-wechat",
+   "desc": "Paused. Updates: thisnick.me/updates",
+   "lang": "HTML",
+   "stars": 5820,
+   "forks": 2352,
+   "today": 1024,
+   "period": "today",
+   "contributors": [
+    "thisnick",
+    "claude",
+    "github-actions",
+    "teest114514",
+    "muzi-xiaoren"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-30",
+   "change": "down",
+   "delta": 4,
+   "prev_rank": 4
+  },
+  {
+   "repo": "coreyhaines31/marketingskills",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+   "lang": "JavaScript",
+   "stars": 70176,
+   "forks": 10505,
+   "today": 313,
+   "period": "today",
+   "contributors": [
+    "coreyhaines31",
+    "claude",
+    "rudycelekli",
+    "ampagent",
+    "aaronbeashel"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-30",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "lang": "Python",
+   "stars": 90060,
+   "forks": 7243,
+   "today": 403,
+   "period": "today",
+   "contributors": [
+    "myhloli",
+    "github-actions",
+    "claude",
+    "Sidney233",
+    "dt-yy"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-30",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "lang": "TypeScript",
+   "stars": 226717,
+   "forks": 11823,
+   "today": 515,
+   "period": "today",
+   "contributors": [
+    "mogery",
+    "nickscamara",
+    "rafaelsideguide",
+    "abimaelmartell",
+    "capy-ai"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-30",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "lang": "Shell",
+   "stars": 346329,
+   "forks": 30679,
+   "today": 541,
+   "period": "today",
+   "contributors": [
+    "obra",
+    "arittr",
+    "claude",
+    "clkao",
+    "arimu1"
+   ],
+   "rank": 12,
+   "prev_day": "2026-12-30",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "physicsdolphin/nv-uefi-unlocker",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "lang": "Rust",
+   "stars": 6501,
+   "forks": 486,
+   "today": 1170,
+   "period": "today",
+   "contributors": [
+    "physicsdolphin",
+    "claude",
+    "Catnip202X",
+    "steppergg",
+    "forgottenlab"
+   ],
+   "rank": 13,
+   "prev_day": "2026-12-30",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "yushui2022/Moltskin-Browser",
+   "url": "https://github.com/yushui2022/Moltskin-Browser",
+   "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+   "lang": "Python",
+   "stars": 2990,
+   "forks": 441,
+   "today": 520,
+   "period": "today",
+   "contributors": [
+    "yushui2022",
+    "Yeadon8888",
+    "tbs567-rgb",
+    "ferqis",
+    "mxl123"
+   ],
+   "rank": 14,
+   "prev_day": "2026-12-30",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "lang": "Python",
+   "stars": 278404,
+   "forks": 63980,
+   "today": 776,
+   "period": "today",
+   "contributors": [
+    "teknium1",
+    "kshitijk4poor",
+    "c2h5oh",
+    "OutThisLife",
+    "BearHuddleston"
+   ],
+   "rank": 15,
+   "prev_day": "2026-12-30",
+   "change": "down",
+   "delta": 4,
+   "prev_rank": 11
+  },
+  {
+   "repo": "togg53192-cmd/jailbreaks",
+   "url": "https://github.com/togg53192-cmd/jailbreaks",
+   "desc": "LIST OF ALL MY JAILBREAKS",
+   "lang": "",
+   "stars": 33380,
+   "forks": 6870,
+   "today": 1164,
+   "period": "today",
+   "contributors": [
+    "togg53192-cmd",
+    "reblox01",
+    "raghavraut",
+    "rfhwef",
+    "RealThanhNguyxn"
+   ],
+   "rank": 16,
+   "prev_day": "2026-12-30",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
