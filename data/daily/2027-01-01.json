@@ -1,0 +1,331 @@
+{
+ "date": "2027-01-01",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2027-01-01 16:02:47",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2026-12-31",
+ "dropped": [
+  {
+   "repo": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "rank": 1,
+   "stars": 33360,
+   "today": 2574
+  },
+  {
+   "repo": "OpenBMB/VoxCPM",
+   "url": "https://github.com/OpenBMB/VoxCPM",
+   "rank": 4,
+   "stars": 46962,
+   "today": 495
+  },
+  {
+   "repo": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "rank": 5,
+   "stars": 134310,
+   "today": 1065
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "rank": 6,
+   "stars": 32511,
+   "today": 2052
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "url": "https://github.com/infiniflow/ragflow",
+   "rank": 7,
+   "stars": 97379,
+   "today": 635
+  },
+  {
+   "repo": "thisnick/agent-wechat",
+   "url": "https://github.com/thisnick/agent-wechat",
+   "rank": 8,
+   "stars": 5820,
+   "today": 1024
+  },
+  {
+   "repo": "coreyhaines31/marketingskills",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "rank": 9,
+   "stars": 70176,
+   "today": 313
+  },
+  {
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "rank": 12,
+   "stars": 346329,
+   "today": 541
+  },
+  {
+   "repo": "yushui2022/Moltskin-Browser",
+   "url": "https://github.com/yushui2022/Moltskin-Browser",
+   "rank": 14,
+   "stars": 2990,
+   "today": 520
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "rank": 15,
+   "stars": 278404,
+   "today": 776
+  },
+  {
+   "repo": "togg53192-cmd/jailbreaks",
+   "url": "https://github.com/togg53192-cmd/jailbreaks",
+   "rank": 16,
+   "stars": 33380,
+   "today": 1164
+  }
+ ],
+ "items": [
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "lang": "Python",
+   "stars": 16224,
+   "forks": 1316,
+   "today": 1260,
+   "period": "today",
+   "contributors": [
+    "0x0funky",
+    "claude",
+    "hwl668",
+    "freespace8",
+    "rudycelekli"
+   ],
+   "rank": 1,
+   "prev_day": "2026-12-31",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 2
+  },
+  {
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": 363880,
+   "forks": 30776,
+   "today": 1489,
+   "period": "today",
+   "contributors": [
+    "mattpocock",
+    "claude",
+    "github-actions",
+    "joelhooks",
+    "shitratgit"
+   ],
+   "rank": 2,
+   "prev_day": "2026-12-31",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 3
+  },
+  {
+   "repo": "KeygraphHQ/shannon",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "lang": "TypeScript",
+   "stars": 56122,
+   "forks": 6625,
+   "today": 207,
+   "period": "today",
+   "contributors": [
+    "ajmallesh",
+    "ezl-keygraph",
+    "claude",
+    "keygraphVarun",
+    "george-keygraph"
+   ],
+   "rank": 3,
+   "prev_day": "2026-12-31",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "lang": "Python",
+   "stars": 90786,
+   "forks": 7287,
+   "today": 968,
+   "period": "today",
+   "contributors": [
+    "myhloli",
+    "github-actions",
+    "claude",
+    "Sidney233",
+    "dt-yy"
+   ],
+   "rank": 4,
+   "prev_day": "2026-12-31",
+   "change": "up",
+   "delta": -6,
+   "prev_rank": 10
+  },
+  {
+   "repo": "soxoj/maigret",
+   "url": "https://github.com/soxoj/maigret",
+   "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+   "lang": "Python",
+   "stars": 43160,
+   "forks": 3589,
+   "today": 152,
+   "period": "today",
+   "contributors": [
+    "soxoj",
+    "dependabot",
+    "kustermariocoding",
+    "GeneralTony007"
+   ],
+   "rank": 5,
+   "prev_day": "2026-12-31",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "lang": "TypeScript",
+   "stars": 227621,
+   "forks": 11874,
+   "today": 1189,
+   "period": "today",
+   "contributors": [
+    "mogery",
+    "nickscamara",
+    "rafaelsideguide",
+    "abimaelmartell",
+    "capy-ai"
+   ],
+   "rank": 6,
+   "prev_day": "2026-12-31",
+   "change": "up",
+   "delta": -5,
+   "prev_rank": 11
+  },
+  {
+   "repo": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+   "lang": "TypeScript",
+   "stars": 9895,
+   "forks": 704,
+   "today": 318,
+   "period": "today",
+   "contributors": [
+    "shinyobjectz",
+    "claude",
+    "Sarverott",
+    "JimGHTB12",
+    "SirSicard"
+   ],
+   "rank": 7,
+   "prev_day": "2026-12-31",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "hatchet-dev/hatchet",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "lang": "Go",
+   "stars": 8854,
+   "forks": 603,
+   "today": 35,
+   "period": "today",
+   "contributors": [
+    "dependabot",
+    "abelanger5",
+    "mrkaye97",
+    "grutt",
+    "mnafees"
+   ],
+   "rank": 8,
+   "prev_day": "2026-12-31",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "bytedance/deer-flow",
+   "url": "https://github.com/bytedance/deer-flow",
+   "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+   "lang": "Python",
+   "stars": 88431,
+   "forks": 12668,
+   "today": 376,
+   "period": "today",
+   "contributors": [
+    "WillemJiang",
+    "MagicCube",
+    "claude",
+    "hetaoBackend",
+    "henry-byted"
+   ],
+   "rank": 9,
+   "prev_day": "2026-12-31",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "physicsdolphin/nv-uefi-unlocker",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "lang": "Rust",
+   "stars": 8151,
+   "forks": 569,
+   "today": 1774,
+   "period": "today",
+   "contributors": [
+    "physicsdolphin",
+    "claude",
+    "Catnip202X",
+    "steppergg",
+    "Unbistrackted"
+   ],
+   "rank": 10,
+   "prev_day": "2026-12-31",
+   "change": "up",
+   "delta": -3,
+   "prev_rank": 13
+  },
+  {
+   "repo": "OpenBMB/MiniCPM-o",
+   "url": "https://github.com/OpenBMB/MiniCPM-o",
+   "desc": "See, listen, and speak while thinking and acting.",
+   "lang": "Python",
+   "stars": 28151,
+   "forks": 2215,
+   "today": 213,
+   "period": "today",
+   "contributors": [
+    "yiranyyu",
+    "tc-mb",
+    "iceflame89",
+    "yaoyuanTHU",
+    "YuzaChongyi"
+   ],
+   "rank": 11,
+   "prev_day": "2026-12-31",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
