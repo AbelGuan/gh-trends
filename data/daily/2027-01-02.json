@@ -1,0 +1,370 @@
+{
+ "date": "2027-01-02",
+ "since": "daily",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2027-01-02 15:39:41",
+ "url": "https://github.com/trending?since=daily",
+ "prev_date": "2027-01-01",
+ "dropped": [
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "rank": 1,
+   "stars": 16224,
+   "today": 1260
+  },
+  {
+   "repo": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "rank": 4,
+   "stars": 90786,
+   "today": 968
+  },
+  {
+   "repo": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "rank": 7,
+   "stars": 9895,
+   "today": 318
+  },
+  {
+   "repo": "bytedance/deer-flow",
+   "url": "https://github.com/bytedance/deer-flow",
+   "rank": 9,
+   "stars": 88431,
+   "today": 376
+  }
+ ],
+ "items": [
+  {
+   "repo": "physicsdolphin/nv-uefi-unlocker",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "lang": "Rust",
+   "stars": 10061,
+   "forks": 668,
+   "today": 1564,
+   "period": "today",
+   "contributors": [
+    "physicsdolphin",
+    "claude",
+    "Catnip202X",
+    "steppergg",
+    "Unbistrackted"
+   ],
+   "rank": 1,
+   "prev_day": "2027-01-01",
+   "change": "up",
+   "delta": -9,
+   "prev_rank": 10
+  },
+  {
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": 365255,
+   "forks": 30877,
+   "today": 1051,
+   "period": "today",
+   "contributors": [
+    "mattpocock",
+    "claude",
+    "github-actions",
+    "joelhooks",
+    "shitratgit"
+   ],
+   "rank": 2,
+   "prev_day": "2027-01-01",
+   "change": "same",
+   "delta": 0,
+   "prev_rank": 2
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "lang": "TypeScript",
+   "stars": 228647,
+   "forks": 11935,
+   "today": 909,
+   "period": "today",
+   "contributors": [
+    "mogery",
+    "nickscamara",
+    "rafaelsideguide",
+    "abimaelmartell",
+    "capy-ai"
+   ],
+   "rank": 3,
+   "prev_day": "2027-01-01",
+   "change": "up",
+   "delta": -3,
+   "prev_rank": 6
+  },
+  {
+   "repo": "t8y2/motty",
+   "url": "https://github.com/t8y2/motty",
+   "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "lang": "Go",
+   "stars": 7108,
+   "forks": 643,
+   "today": 124,
+   "period": "today",
+   "contributors": [
+    "t8y2",
+    "DeanCen",
+    "Ezreal-byte",
+    "docooler",
+    "ken0912"
+   ],
+   "rank": 4,
+   "prev_day": "2027-01-01",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "AlexsJones/llmfit",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+   "lang": "Rust",
+   "stars": 42585,
+   "forks": 2816,
+   "today": 45,
+   "period": "today",
+   "contributors": [
+    "AlexsJones",
+    "claude",
+    "dependabot",
+    "github-actions",
+    "three-foxes-in-a-trenchcoat"
+   ],
+   "rank": 5,
+   "prev_day": "2027-01-01",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "OpenBMB/MiniCPM-o",
+   "url": "https://github.com/OpenBMB/MiniCPM-o",
+   "desc": "See, listen, and speak while thinking and acting.",
+   "lang": "Python",
+   "stars": 28447,
+   "forks": 2235,
+   "today": 362,
+   "period": "today",
+   "contributors": [
+    "yiranyyu",
+    "tc-mb",
+    "iceflame89",
+    "yaoyuanTHU",
+    "YuzaChongyi"
+   ],
+   "rank": 6,
+   "prev_day": "2027-01-01",
+   "change": "up",
+   "delta": -5,
+   "prev_rank": 11
+  },
+  {
+   "repo": "KeygraphHQ/shannon",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "lang": "TypeScript",
+   "stars": 56584,
+   "forks": 6661,
+   "today": 444,
+   "period": "today",
+   "contributors": [
+    "ajmallesh",
+    "ezl-keygraph",
+    "claude",
+    "keygraphVarun",
+    "george-keygraph"
+   ],
+   "rank": 7,
+   "prev_day": "2027-01-01",
+   "change": "down",
+   "delta": 4,
+   "prev_rank": 3
+  },
+  {
+   "repo": "soxoj/maigret",
+   "url": "https://github.com/soxoj/maigret",
+   "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+   "lang": "Python",
+   "stars": 43961,
+   "forks": 3640,
+   "today": 684,
+   "period": "today",
+   "contributors": [
+    "soxoj",
+    "dependabot",
+    "kustermariocoding",
+    "GeneralTony007"
+   ],
+   "rank": 8,
+   "prev_day": "2027-01-01",
+   "change": "down",
+   "delta": 3,
+   "prev_rank": 5
+  },
+  {
+   "repo": "google/osv-scanner",
+   "url": "https://github.com/google/osv-scanner",
+   "desc": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+   "lang": "Go",
+   "stars": 12746,
+   "forks": 984,
+   "today": 144,
+   "period": "today",
+   "contributors": [
+    "G-Rath",
+    "another-rex",
+    "renovate-bot",
+    "osv-robot",
+    "cuixq"
+   ],
+   "rank": 9,
+   "prev_day": "2027-01-01",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "LadybirdBrowser/ladybird",
+   "url": "https://github.com/LadybirdBrowser/ladybird",
+   "desc": "Truly independent web browser",
+   "lang": "Rust",
+   "stars": 73718,
+   "forks": 3566,
+   "today": 161,
+   "period": "today",
+   "contributors": [
+    "awesomekling",
+    "trflynn89",
+    "kalenikaliaksandr",
+    "shannonbooth",
+    "AtkinsSJ"
+   ],
+   "rank": 10,
+   "prev_day": "2027-01-01",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+   "lang": "Python",
+   "stars": 86709,
+   "forks": 8141,
+   "today": 200,
+   "period": "today",
+   "contributors": [
+    "danielhanchen",
+    "pre-commit-ci",
+    "shimmyshimmer",
+    "NilayYadav",
+    "oobabooga"
+   ],
+   "rank": 11,
+   "prev_day": "2027-01-01",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "huggingface/speech-to-speech",
+   "url": "https://github.com/huggingface/speech-to-speech",
+   "desc": "Build voice agents with open-source models",
+   "lang": "Python",
+   "stars": 14899,
+   "forks": 1821,
+   "today": 195,
+   "period": "today",
+   "contributors": [
+    "andimarafioti",
+    "jackboyla",
+    "eustlb",
+    "A-Mahla",
+    "salignatmoandal"
+   ],
+   "rank": 12,
+   "prev_day": "2027-01-01",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "hatchet-dev/hatchet",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "lang": "Go",
+   "stars": 9234,
+   "forks": 626,
+   "today": 309,
+   "period": "today",
+   "contributors": [
+    "dependabot",
+    "abelanger5",
+    "mrkaye97",
+    "grutt",
+    "mnafees"
+   ],
+   "rank": 13,
+   "prev_day": "2027-01-01",
+   "change": "down",
+   "delta": 5,
+   "prev_rank": 8
+  },
+  {
+   "repo": "NVIDIA/SkillEvaluator",
+   "url": "https://github.com/NVIDIA/SkillEvaluator",
+   "desc": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+   "lang": "Python",
+   "stars": 6068,
+   "forks": 532,
+   "today": 177,
+   "period": "today",
+   "contributors": [
+    "rng1995",
+    "chrisknvidia",
+    "claude",
+    "YMuskrat",
+    "Afloat16"
+   ],
+   "rank": 14,
+   "prev_day": "2027-01-01",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "DavidHDev/react-bits",
+   "url": "https://github.com/DavidHDev/react-bits",
+   "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+   "lang": "JavaScript",
+   "stars": 56960,
+   "forks": 2970,
+   "today": 397,
+   "period": "today",
+   "contributors": [
+    "DavidHDev",
+    "EnderRomantice",
+    "PedroMarianoAlmeida",
+    "Copilot",
+    "joyalgeorgekj"
+   ],
+   "rank": 15,
+   "prev_day": "2027-01-01",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}

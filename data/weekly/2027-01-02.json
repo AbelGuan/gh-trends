@@ -1,0 +1,341 @@
+{
+ "date": "2027-01-02",
+ "since": "weekly",
+ "lang": "",
+ "spoken": "",
+ "fetched_at": "2027-01-02 15:39:42",
+ "url": "https://github.com/trending?since=weekly",
+ "prev_date": "2027-01-01",
+ "dropped": [
+  {
+   "repo": "google/or-tools",
+   "url": "https://github.com/google/or-tools",
+   "rank": 12,
+   "stars": 17063,
+   "today": 2299
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "rank": 13,
+   "stars": 87794,
+   "today": 13294
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "rank": 14,
+   "stars": 17070,
+   "today": 4689
+  }
+ ],
+ "items": [
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "desc": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+   "lang": "Python",
+   "stars": 16852,
+   "forks": 1361,
+   "today": 9273,
+   "period": "this week",
+   "contributors": [
+    "0x0funky",
+    "claude",
+    "hwl668",
+    "freespace8",
+    "rudycelekli"
+   ],
+   "rank": 1,
+   "prev_day": "2027-01-01",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 2
+  },
+  {
+   "repo": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "lang": "Python",
+   "stars": 25356,
+   "forks": 3245,
+   "today": 7767,
+   "period": "this week",
+   "contributors": [
+    "Thysrael",
+    "claude",
+    "AdithyanandanArun",
+    "rudycelekli",
+    "arjunbattula17"
+   ],
+   "rank": 2,
+   "prev_day": "2027-01-01",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 1
+  },
+  {
+   "repo": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "lang": "Python",
+   "stars": 91104,
+   "forks": 7314,
+   "today": 5320,
+   "period": "this week",
+   "contributors": [
+    "myhloli",
+    "github-actions",
+    "claude",
+    "Sidney233",
+    "dt-yy"
+   ],
+   "rank": 3,
+   "prev_day": "2027-01-01",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 4
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": 18601,
+   "forks": 1706,
+   "today": 7012,
+   "period": "this week",
+   "contributors": [
+    "kalil0321",
+    "claude",
+    "johnson020202",
+    "maxazure",
+    "cursoragent"
+   ],
+   "rank": 4,
+   "prev_day": "2027-01-01",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 3
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": 34530,
+   "forks": 6106,
+   "today": 9949,
+   "period": "this week",
+   "contributors": [
+    "PurpleCHOIms",
+    "NetVar1337",
+    "cursoragent",
+    "claude",
+    "samirhvbr"
+   ],
+   "rank": 5,
+   "prev_day": "2027-01-01",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 6
+  },
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "lang": "Python",
+   "stars": 132354,
+   "forks": 11884,
+   "today": 8655,
+   "period": "this week",
+   "contributors": [
+    "Panniantong",
+    "claude",
+    "LohseZSai",
+    "remote-controlled-man",
+    "nyxst4ck"
+   ],
+   "rank": 6,
+   "prev_day": "2027-01-01",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 5
+  },
+  {
+   "repo": "anhao/ai-pose-gallery-zh",
+   "url": "https://github.com/anhao/ai-pose-gallery-zh",
+   "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+   "lang": "TypeScript",
+   "stars": 14061,
+   "forks": 3510,
+   "today": 2851,
+   "period": "this week",
+   "contributors": [
+    "anhao",
+    "H-Bole",
+    "hamr-hub",
+    "claude",
+    "woaibiancheng111"
+   ],
+   "rank": 7,
+   "prev_day": "2027-01-01",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 8
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "lang": "Python",
+   "stars": 178147,
+   "forks": 18386,
+   "today": 6816,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "viettranx",
+    "mrgoonie",
+    "clark-cant",
+    "ryrk1020"
+   ],
+   "rank": 8,
+   "prev_day": "2027-01-01",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 7
+  },
+  {
+   "repo": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+   "lang": "TypeScript",
+   "stars": 10418,
+   "forks": 737,
+   "today": 3557,
+   "period": "this week",
+   "contributors": [
+    "shinyobjectz",
+    "claude",
+    "Sarverott",
+    "JimGHTB12",
+    "SirSicard"
+   ],
+   "rank": 9,
+   "prev_day": "2027-01-01",
+   "change": "up",
+   "delta": -1,
+   "prev_rank": 10
+  },
+  {
+   "repo": "sergebulaev/linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "lang": "Python",
+   "stars": 10006,
+   "forks": 1249,
+   "today": 3072,
+   "period": "this week",
+   "contributors": [
+    "claude",
+    "sergebulaev",
+    "dependabot",
+    "Prasadkurapati"
+   ],
+   "rank": 10,
+   "prev_day": "2027-01-01",
+   "change": "down",
+   "delta": 1,
+   "prev_rank": 9
+  },
+  {
+   "repo": "OpenBMB/VoxCPM",
+   "url": "https://github.com/OpenBMB/VoxCPM",
+   "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+   "lang": "Python",
+   "stars": 47320,
+   "forks": 5341,
+   "today": 2621,
+   "period": "this week",
+   "contributors": [
+    "Labmem-Zhouyx",
+    "a710128",
+    "bcsdcox",
+    "liuxin99",
+    "VoxInstruct"
+   ],
+   "rank": 11,
+   "prev_day": "2027-01-01",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "bytedance/deer-flow",
+   "url": "https://github.com/bytedance/deer-flow",
+   "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+   "lang": "Python",
+   "stars": 88676,
+   "forks": 12715,
+   "today": 1784,
+   "period": "this week",
+   "contributors": [
+    "WillemJiang",
+    "MagicCube",
+    "claude",
+    "hetaoBackend",
+    "henry-byted"
+   ],
+   "rank": 12,
+   "prev_day": "2027-01-01",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  },
+  {
+   "repo": "Gamer92000/echo-dot-assist",
+   "url": "https://github.com/Gamer92000/echo-dot-assist",
+   "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+   "lang": "C",
+   "stars": 4975,
+   "forks": 442,
+   "today": 1356,
+   "period": "this week",
+   "contributors": [
+    "Gamer92000",
+    "claude",
+    "rafaeljabbour",
+    "Nt-f",
+    "baudneo"
+   ],
+   "rank": 13,
+   "prev_day": "2027-01-01",
+   "change": "down",
+   "delta": 2,
+   "prev_rank": 11
+  },
+  {
+   "repo": "NVIDIA/warp",
+   "url": "https://github.com/NVIDIA/warp",
+   "desc": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+   "lang": "Python",
+   "stars": 9110,
+   "forks": 903,
+   "today": 1550,
+   "period": "this week",
+   "contributors": [
+    "shi-eric",
+    "mmacklin",
+    "christophercrouzet",
+    "actions-user",
+    "c0d1f1ed"
+   ],
+   "rank": 14,
+   "prev_day": "2027-01-01",
+   "change": "new",
+   "delta": null,
+   "prev_rank": null
+  }
+ ]
+}
